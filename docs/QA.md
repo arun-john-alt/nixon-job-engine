@@ -284,3 +284,12 @@ The policy watchdog dispatched one due recovery with recovery=true. Its build an
 All 20 current Career Ops requisitions had complete employer descriptions and exact application evidence independently refreshed. Description hashes and confirmed profile facts were unchanged, so prior five-dimension assessments and separate weighted matches were retained. Results: one recommendation, 13 with gaps, six out of scope. Public-employer research returned already-covered roles, unrelated roles and roles outside the allowed geography; none was promoted based on a search snippet. Full reports remain private.
 
 All 54 Node and 113 Python tests passed, along with validation and the public-only build/privacy gate. Bundled Chromium checked Career Ops, navigation and job details at 1440px and 390px using a temporary local server, with no page errors or horizontal overflow. No Sivanesh workflow was inspected or changed.
+
+
+## 30 November 2026 IST: current review and dispatch verification
+
+The canonical watchdog's dispatch request returned unexpected EOF. Before retrying, checked run history: recovery run 46354069932 had actually been accepted and completed successfully, including deployment. No duplicate recovery was dispatched. The earlier cloud watchdog failure was the existing three-per-24-hour budget alert. The refreshed pool remains at 17 confirmed matches plus 12 pending assessments; the seven-day record still needs attention. Source failures were not treated as vacancy closures.
+
+Refreshed full descriptions and exact application evidence for 21 requisitions. Reconciled the completed review to the latest 20-candidate queue: one recommendation, 13 with gaps and six out of scope. The additional KLA requisition was assessed privately at native 3.3/5 and weighted 76%, Low confidence, but is absent from the latest queue and was not promoted. Python/Selenium alternatives were accepted as written; strong software-design and practical AI-tooling depth remain unconfirmed. Missing queue entries are not automatically closed. Private reports preserve complete evidence.
+
+All 54 Node and 113 Python tests passed; validation and the public-only build/privacy gate passed. Bundled Chromium checked Career Ops, navigation and details at 1440px and 390px with no page errors or horizontal overflow using a temporary local server. No Sivanesh workflow was inspected or changed.
