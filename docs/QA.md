@@ -293,3 +293,12 @@ The canonical watchdog's dispatch request returned unexpected EOF. Before retryi
 Refreshed full descriptions and exact application evidence for 21 requisitions. Reconciled the completed review to the latest 20-candidate queue: one recommendation, 13 with gaps and six out of scope. The additional KLA requisition was assessed privately at native 3.3/5 and weighted 76%, Low confidence, but is absent from the latest queue and was not promoted. Python/Selenium alternatives were accepted as written; strong software-design and practical AI-tooling depth remain unconfirmed. Missing queue entries are not automatically closed. Private reports preserve complete evidence.
 
 All 54 Node and 113 Python tests passed; validation and the public-only build/privacy gate passed. Bundled Chromium checked Career Ops, navigation and details at 1440px and 390px with no page errors or horizontal overflow using a temporary local server. No Sivanesh workflow was inspected or changed.
+
+
+## 1 December 2026 IST: repair a calendar-dependent test
+
+Recovery run 46580331964 stopped before discovery because the identity test expected a 30 November deadline to remain live on 1 December. Production correctly treated the deadline as past. Fixed the test clock at 16 September 2026, preserving the existing live-deadline assertion, and added an exact-requisition expired-deadline assertion. Production vacancy rules are unchanged. The watchdog respected its 25-minute cooldown; no duplicate recovery was dispatched.
+
+The local pinned Career Ops scan is partial: eight candidates, 32 source failures. All eight have full employer descriptions and freshly checked exact application evidence. Unchanged hashes and profile facts retain prior independent assessments: one recommendation, six with gaps and one out of scope. Missing scanner entries are unconfirmed, not closed. The last cloud pool has 16 confirmed matches and 11 awaiting assessment; discovery remains overdue until the repaired cloud run succeeds.
+
+All 54 Node and 114 Python tests passed after the repair, including five identity tests. Validation and the public-only build/privacy gate passed. Bundled Chromium checked Career Ops, job navigation and details at 1440px and 390px without page errors or horizontal overflow. Full evidence reports remain private; no Sivanesh workflow was inspected or changed.
