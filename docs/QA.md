@@ -307,3 +307,16 @@ All 54 Node and 114 Python tests passed after the repair, including five identit
 GitHub access recovered at the 09:30 UTC check. Published the repair without rewriting remote history. The canonical watchdog's recovery run 46617143303 checked out the latest main, passed the repaired tests, completed discovery and deployed successfully. The live pool has 16 reviewed, confirmed matches and 11 pending assessments: four below the minimum. Seven-day observations still show shortfalls and source errors on all seven dates.
 
 Reconciled today's evaluation to the recovered 19-candidate queue. All 19 complete descriptions and exact application endpoints were independently refreshed successfully. Eighteen unchanged hashes retained their prior assessments. The new Bosch automotive sales-quality/warranty role is out of scope: vehicle diagnostics, warranty settlements, relevant engineering qualifications and 11+ years are not established by Nixon's software QA record. Native rating 1.8/5 and weighted 21% are separate judgments; pay and culture remain unknown. Results: one recommendation, 11 with gaps, seven out of scope, none blocked. Full reports remain private. Validation and the build/privacy gate passed after reconciliation.
+
+
+## 2 December 2026 IST: daily evidence refresh
+
+The canonical policy watchdog dispatched recovery run 46815375434 with recovery=true after confirming no active engine run. Discovery and Pages deployment succeeded. The pool has 17 reviewed, confirmed matches and 11 pending assessments, three below the minimum. The seven-day record still shows shortfalls and source errors on all seven dates. Shared discovery reports 40 incomplete sources, mostly partial Workday searches; this does not establish vacancy closure. A separate exact Logitech check found HTTP 429 at the employer robots endpoint, so no restricted fetch was attempted.
+
+Reconciled today's evaluation to all 21 current candidates. Twenty complete employer descriptions and exact application endpoints were independently refreshed; unchanged hashes and confirmed profile facts retained their independent assessments. Logitech Hardware Test Automation Engineer remains blocked with historical evidence preserved privately. Results: one recommendation, 12 with gaps, seven out of scope and one blocked. No new qualifying match was promoted. Salary and team culture remain unknown where unsupported.
+
+Additional employer research checked [Tactive's official careers page](https://www.tactivesoft.com/careers/), which lists Senior Quality Engineer, Manual Testing, at 5-7 years, rather than establishing the indexed QA Manager opening. The [Precision careers site](https://careers.precisiongroupcompanies.com/) did not establish an exact eligible application endpoint or supported scanner board in this check. Neither lead was counted or assigned scanner provenance.
+
+All 54 Node and 114 Python tests passed. Dataset validation and the public-only build/privacy gate passed. Full descriptions and private reports remain outside the repository. No Sivanesh workflow was inspected or changed.
+
+Bundled Chromium checked Career Ops, navigation and job details at 1440px and 390px using a temporary local server. No page errors or horizontal overflow were found.
