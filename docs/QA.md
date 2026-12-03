@@ -320,3 +320,14 @@ Additional employer research checked [Tactive's official careers page](https://w
 All 54 Node and 114 Python tests passed. Dataset validation and the public-only build/privacy gate passed. Full descriptions and private reports remain outside the repository. No Sivanesh workflow was inspected or changed.
 
 Bundled Chromium checked Career Ops, navigation and job details at 1440px and 390px using a temporary local server. No page errors or horizontal overflow were found.
+
+
+## 3 December 2026 IST: current evidence and independent review
+
+The canonical watchdog dispatched recovery run 47039936675 with recovery=true after checking for active runs and enforcing the separate recovery budget and cooldown. Discovery and Pages deployment succeeded. The pool remains at 17 reviewed, confirmed matches plus 11 pending assessments, three below the minimum. Seven-day observations still record shortfalls and source errors on all seven dates. Shared discovery has 35 incomplete sources: 33 partial Workday searches, Rifa AI HTTP 404 and n8n's response-size limit. These failures do not establish vacancy closure.
+
+All 20 current Career Ops candidates have complete employer descriptions and exact application availability independently refreshed. Nineteen unchanged hashes retained their previous five-dimension assessments. The new NielsenIQ Senior Software Test Engineer requisition 744000164723729 received native 3.3/5 and weighted 76%, Low confidence. Selenium/API automation, CI and technical leadership align partly; required Java/TypeScript/JavaScript depth and delivery of AI-assisted quality initiatives remain unconfirmed. Playwright is an accepted alternative, not a mandatory missing skill. The role does not state people management. Unknown pay and team culture remain explicit. Results: one recommendation, 13 with gaps, six out of scope, none blocked in the current queue. Absent Logitech and QIMA entries were not marked closed; historical reports remain private.
+
+Further management-role research checked the [ConnectWise employer board](https://job-boards.greenhouse.io/connectwise). Its quality-engineering management listings were in Mumbai and Pune, without established Chennai or fully remote India eligibility. No out-of-geography listing or title-only lead was counted.
+
+All 54 Node and 114 Python tests passed. Validation and the public-only build/privacy gate passed. Bundled Chromium checked Career Ops, navigation and job details at 1440px and 390px using a temporary local server, with no page errors or horizontal overflow. No Sivanesh workflow was inspected or changed.
