@@ -158,14 +158,14 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-03T05:07:20+00:00",
+    "checkedAt": "2026-12-03T06:12:30+00:00",
     "scanDateIst": "2026-12-03",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 45300,
+    "examined": 45378,
     "candidateCount": 20,
-    "sourceFailures": 5,
+    "sourceFailures": 3,
     "candidates": [
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
@@ -180,6 +180,12 @@
         "location": "Chennai, , India"
       },
       {
+        "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000101650945-software-test-engineer-wi-fi",
+        "company": "Arista Networks",
+        "title": "Software Test Engineer (Wi-Fi)",
+        "location": "Chennai, TN, India"
+      },
+      {
         "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
         "company": "Rotork",
         "title": "Senior Supplier Quality & Development Engineer",
@@ -192,9 +198,9 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000101650945-software-test-engineer-wi-fi",
-        "company": "Arista Networks",
-        "title": "Software Test Engineer (Wi-Fi)",
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164723729-senior-software-test-engineer-java-selenium-playwright",
+        "company": "NielsenIQ",
+        "title": "Senior Software Test Engineer (Java, Selenium/ Playwright)",
         "location": "Chennai, TN, India"
       },
       {
@@ -208,12 +214,6 @@
         "company": "Extreme Networks",
         "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
         "location": "Chennai, India"
-      },
-      {
-        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164723729-senior-software-test-engineer-java-selenium-playwright",
-        "company": "NielsenIQ",
-        "title": "Senior Software Test Engineer (Java, Selenium/ Playwright)",
-        "location": "Chennai, TN, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162021055-salesforce-testing",
@@ -240,10 +240,10 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
@@ -252,10 +252,10 @@
         "location": "Chennai, Tamil Nadu, India"
       },
       {
-        "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
-        "company": "Insurity India",
-        "title": "Manager, QA",
-        "location": "Remote - India"
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
       },
       {
         "url": "https://jobs.ashbyhq.com/netgear/bc2fb26b-43ef-44d5-9813-b33601fb1af6",
@@ -270,10 +270,10 @@
         "location": "Chennai, India · Chennai"
       },
       {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
+        "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
+        "company": "Insurity India",
+        "title": "Manager, QA",
+        "location": "Remote - India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
