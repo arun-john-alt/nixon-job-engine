@@ -158,12 +158,12 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-02T22:05:51+00:00",
+    "checkedAt": "2026-12-03T05:07:20+00:00",
     "scanDateIst": "2026-12-03",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 45360,
+    "examined": 45300,
     "candidateCount": 20,
     "sourceFailures": 5,
     "candidates": [
@@ -198,12 +198,6 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164723729-senior-software-test-engineer-java-selenium-playwright",
-        "company": "NielsenIQ",
-        "title": "Senior Software Test Engineer (Java, Selenium/ Playwright)",
-        "location": "Chennai, TN, India"
-      },
-      {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
         "company": "Extreme Networks",
         "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
@@ -214,6 +208,12 @@
         "company": "Extreme Networks",
         "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
         "location": "Chennai, India"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164723729-senior-software-test-engineer-java-selenium-playwright",
+        "company": "NielsenIQ",
+        "title": "Senior Software Test Engineer (Java, Selenium/ Playwright)",
+        "location": "Chennai, TN, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162021055-salesforce-testing",
@@ -252,12 +252,6 @@
         "location": "Chennai, Tamil Nadu, India"
       },
       {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
-      },
-      {
         "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
         "company": "Insurity India",
         "title": "Manager, QA",
@@ -274,6 +268,12 @@
         "company": "NETGEAR",
         "title": "Sr System Validation Engineer",
         "location": "Chennai, India · Chennai"
+      },
+      {
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
