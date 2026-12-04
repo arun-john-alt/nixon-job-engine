@@ -331,3 +331,14 @@ All 20 current Career Ops candidates have complete employer descriptions and exa
 Further management-role research checked the [ConnectWise employer board](https://job-boards.greenhouse.io/connectwise). Its quality-engineering management listings were in Mumbai and Pune, without established Chennai or fully remote India eligibility. No out-of-geography listing or title-only lead was counted.
 
 All 54 Node and 114 Python tests passed. Validation and the public-only build/privacy gate passed. Bundled Chromium checked Career Ops, navigation and job details at 1440px and 390px using a temporary local server, with no page errors or horizontal overflow. No Sivanesh workflow was inspected or changed.
+
+
+## 4 December 2026 IST: daily evidence refresh
+
+The canonical watchdog found current repository and live data aligned, with no recovery needed after successful engine deployment 47268671514. The earlier failed workflow 47210434478 is the recovery watchdog; it is not an engine or Pages failure. The pool has 16 reviewed, confirmed matches and five pending assessments, four below the minimum. The seven-day record still has shortfalls and source errors on all seven dates. Shared discovery records 33 partial Workday searches and Rifa AI HTTP 404. Failed source checks are not evidence that vacancies closed.
+
+All 21 current Career Ops candidates have complete employer descriptions and exact application availability independently refreshed. Two disconnected employer reads succeeded on a limited retry. All description hashes and confirmed profile facts were unchanged, so prior independent five-dimension assessments and separate weighted matches were retained. Logitech's current exact check succeeded; its prior blocked check was not treated as closure. Results: one recommendation, 14 with gaps, six out of scope, none blocked. Full reports remain private, including unknown pay and culture and the actual skill gaps.
+
+Additional source searches returned the previously seen [Avivo QA Lead](https://avivo.ai/careers/qa-lead/) and an [OmniTech BPO quality-management role](https://www.omnitechsolution.com/solutions/jobs/quality-assurance-manager). Search-index evidence did not establish a new eligible software-QA opening with exact application evidence. Neither was counted or assigned scanner provenance.
+
+All 54 Node and 114 Python tests passed. Dataset validation and the public-only build/privacy gate passed. Bundled Chromium checked Career Ops, navigation and job details at 1440px and 390px using a temporary local server, with no page errors or horizontal overflow. No Sivanesh workflow was inspected or changed.
