@@ -158,26 +158,26 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-04T09:21:36+00:00",
-    "scanDateIst": "2026-12-04",
+    "checkedAt": "2026-12-05T09:07:48+00:00",
+    "scanDateIst": "2026-12-05",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 45173,
-    "candidateCount": 20,
-    "sourceFailures": 5,
+    "examined": 45339,
+    "candidateCount": 22,
+    "sourceFailures": 4,
     "candidates": [
-      {
-        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
-        "company": "MicroStrategy",
-        "title": "Quality Engineer, Senior",
-        "location": "Chennai, , India"
-      },
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
         "company": "YipitData",
         "title": "Senior SDET",
         "location": "India Remote"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
+        "company": "MicroStrategy",
+        "title": "Quality Engineer, Senior",
+        "location": "Chennai, , India"
       },
       {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
@@ -207,6 +207,12 @@
         "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000101650945-software-test-engineer-wi-fi",
         "company": "Arista Networks",
         "title": "Software Test Engineer (Wi-Fi)",
+        "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165234795-senior-software-test-engineer-manual-automation-with-playwright",
+        "company": "NielsenIQ",
+        "title": "Senior Software Test Engineer (Manual + Automation with Playwright)",
         "location": "Chennai, TN, India"
       },
       {
@@ -270,6 +276,18 @@
         "location": "Chennai, India · Chennai"
       },
       {
+        "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Chennai-India/Hardware-Test-Automation-Engineer_148517",
+        "company": "Logitech",
+        "title": "Hardware Test Automation Engineer",
+        "location": "Chennai, India"
+      },
+      {
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
+      },
+      {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
         "company": "Bosch Group",
         "title": "IN_RBIN_Deputy Manager_Sales Quality Warranty",
@@ -280,12 +298,6 @@
         "company": "Bosch Group",
         "title": "Senior Engineer / Assistant Manager - Product Quality Engineer (Chip - Power Tools Plant)",
         "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
       }
     ]
   },
