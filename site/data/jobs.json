@@ -10,7 +10,7 @@
       {
         "source": "Reliability trial",
         "status": "7/7 IST days observed",
-        "detail": "34 real observations. 7 days with opening shortfalls; 7 days with source errors. Missing days cannot count as success. Cloud watchdog plus an existing Mac-based Codex follow-up provide recovery; no new external hosting login is configured."
+        "detail": "35 real observations. 7 days with opening shortfalls; 7 days with source errors. Missing days cannot count as success. Cloud watchdog plus an existing Mac-based Codex follow-up provide recovery; no new external hosting login is configured."
       },
       {
         "source": "Opening target",
@@ -19,13 +19,13 @@
       },
       {
         "source": "Direct application availability",
-        "status": "20 confirmed open; 53 closed; 307 unconfirmed; 10 retained within 48h",
+        "status": "21 confirmed open; 53 closed; 306 unconfirmed; 9 retained within 48h",
         "detail": "Every non-closed record attempted before discovery. Blocked or unprovable vacancies stay unconfirmed; only positive exact-vacancy evidence refreshes the 48-hour clock. No application was submitted."
       },
       {
         "source": "Shared discovery and assessment",
         "status": "115 sources; 8 full-description assessments",
-        "detail": "37 sources incomplete or unavailable. Both sites use the same source registry and connector code. Assessment runs in GitHub without a Mac or model API key; human Career Ops review is supplemental."
+        "detail": "35 sources incomplete or unavailable. Both sites use the same source registry and connector code. Assessment runs in GitHub without a Mac or model API key; human Career Ops review is supplemental."
       },
       {
         "source": "Retired employer feeds",
@@ -124,7 +124,7 @@
       },
       {
         "source": "Employer feed: NielsenIQ",
-        "status": "89 postings examined; 2 relevant",
+        "status": "84 postings examined; 2 relevant",
         "detail": "Complete; public smart career data. Full descriptions required before scoring."
       },
       {
@@ -259,12 +259,12 @@
       },
       {
         "source": "Employer feed: Cloudflare",
-        "status": "539 postings examined; 0 relevant",
+        "status": "540 postings examined; 0 relevant",
         "detail": "Complete; public greenhouse career data. Full descriptions required before scoring."
       },
       {
         "source": "Employer feed: Samsara",
-        "status": "291 postings examined; 0 relevant",
+        "status": "297 postings examined; 0 relevant",
         "detail": "Complete; public greenhouse career data. Full descriptions required before scoring."
       },
       {
@@ -349,7 +349,7 @@
       },
       {
         "source": "Employer feed: AECOM",
-        "status": "428 postings examined; 0 relevant",
+        "status": "429 postings examined; 0 relevant",
         "detail": "Complete; public smart career data. Full descriptions required before scoring."
       },
       {
@@ -450,7 +450,7 @@
       {
         "source": "Employer feed: Uniphore",
         "status": "1 postings examined; 1 relevant",
-        "detail": "Partial career search; absence is not closure; public workday career data. Full descriptions required before scoring."
+        "detail": "Search complete; public workday career data. Full descriptions required before scoring."
       },
       {
         "source": "Employer feed: Gen Digital",
@@ -560,7 +560,7 @@
       {
         "source": "Employer feed: Alation",
         "status": "0 postings examined; 0 relevant",
-        "detail": "Partial career search; absence is not closure; public workday career data. Full descriptions required before scoring."
+        "detail": "Search complete; public workday career data. Full descriptions required before scoring."
       },
       {
         "source": "Employer feed: Bank of America",
@@ -610,7 +610,7 @@
       {
         "source": "Chennai company catalog",
         "status": "699/699 companies checked; 0 new leads this run",
-        "detail": "60 company/career entries attempted with robots checks. 53 connected; 178 blocked/unavailable; 450 need adapters. Unchecked directory entries are research targets, not verified hiring."
+        "detail": "60 company/career entries attempted with robots checks. 56 connected; 178 blocked/unavailable; 450 need adapters. Unchecked directory entries are research targets, not verified hiring."
       },
       {
         "source": "LinkedIn public search index",
@@ -838,10 +838,10 @@
       "catalogSize": 699,
       "checkedThisRun": 60,
       "everChecked": 699,
-      "nextIndex": 59,
+      "nextIndex": 119,
       "newLeads": 0,
-      "linkedBoards": 0,
-      "checkedAt": "2026-12-06T12:28:31+00:00",
+      "linkedBoards": 7,
+      "checkedAt": "2026-12-06T17:09:49+00:00",
       "companies": {
         "rocketlane": {
           "company": "Rocketlane",
@@ -995,7 +995,7 @@
           "careerUrl": "https://www.uniphore.com/careers/",
           "entryType": "career-page",
           "checkedAt": "2026-12-06T12:28:31+00:00",
-          "status": "feed-unavailable",
+          "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
             {
@@ -1014,7 +1014,19 @@
             "workday"
           ],
           "nextCheckAt": "2026-12-06T18:28:31+00:00",
-          "validatedBoards": []
+          "validatedBoards": [
+            {
+              "company": "Uniphore",
+              "kind": "workday",
+              "host": "uniphore.wd503.myworkdayjobs.com",
+              "slug": "uniphore",
+              "site": "Uniphore",
+              "searchTerms": [
+                "Chennai",
+                "remote India"
+              ]
+            }
+          ]
         },
         "fourkites": {
           "company": "FourKites",
@@ -1950,29 +1962,29 @@
           "company": "Zuora",
           "careerUrl": "https://boards.greenhouse.io/zuora",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-60": {
           "company": "Druva",
           "careerUrl": "https://boards.greenhouse.io/druva",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-61": {
           "company": "Zscaler",
           "careerUrl": "https://boards.greenhouse.io/zscaler",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -1985,7 +1997,7 @@
           "atsKinds": [
             "greenhouse"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Zscaler",
@@ -1998,40 +2010,40 @@
           "company": "Rubrik",
           "careerUrl": "https://boards.greenhouse.io/rubrik",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-63": {
           "company": "Netskope",
           "careerUrl": "https://boards.greenhouse.io/netskope",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-64": {
           "company": "Harness",
           "careerUrl": "https://boards.greenhouse.io/harnessinc",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-65": {
           "company": "GitLab",
           "careerUrl": "https://boards.greenhouse.io/gitlab",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2044,7 +2056,7 @@
           "atsKinds": [
             "greenhouse"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "GitLab",
@@ -2057,7 +2069,7 @@
           "company": "Grafana Labs",
           "careerUrl": "https://boards.greenhouse.io/grafanalabs",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2070,7 +2082,7 @@
           "atsKinds": [
             "greenhouse"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Grafana Labs",
@@ -2083,7 +2095,7 @@
           "company": "Canonical",
           "careerUrl": "https://boards.greenhouse.io/canonical",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2096,7 +2108,7 @@
           "atsKinds": [
             "greenhouse"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Canonical",
@@ -2109,95 +2121,95 @@
           "company": "Elastic",
           "careerUrl": "https://boards.greenhouse.io/elastic",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-69": {
           "company": "MongoDB",
           "careerUrl": "https://boards.greenhouse.io/mongodb",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-70": {
           "company": "Cloudflare",
           "careerUrl": "https://boards.greenhouse.io/cloudflare",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-71": {
           "company": "Samsara",
           "careerUrl": "https://boards.greenhouse.io/samsara",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-72": {
           "company": "Toast",
           "careerUrl": "https://boards.greenhouse.io/toast",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-73": {
           "company": "Logitech",
           "careerUrl": "https://logitech.wd5.myworkdayjobs.com/Logitech",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "Skipped: robots disallow or robots could not be checked",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-74": {
           "company": "KLA",
           "careerUrl": "https://kla.wd1.myworkdayjobs.com/Search",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "Skipped: robots disallow or robots could not be checked",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-75": {
           "company": "Trimble",
           "careerUrl": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "Skipped: robots disallow or robots could not be checked",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-76": {
           "company": "Expeditors",
           "careerUrl": "https://careers.smartrecruiters.com/Expeditors",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2210,7 +2222,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Expeditors",
@@ -2223,7 +2235,7 @@
           "company": "AECOM",
           "careerUrl": "https://careers.smartrecruiters.com/AECOM2",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2236,7 +2248,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "AECOM",
@@ -2249,40 +2261,40 @@
           "company": "Accor",
           "careerUrl": "https://careers.smartrecruiters.com/AccorHotel",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-79": {
           "company": "H&M",
           "careerUrl": "https://careers.smartrecruiters.com/HMGroup",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-80": {
           "company": "Veolia",
           "careerUrl": "https://careers.smartrecruiters.com/VeoliaEnvironnementSA",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-81": {
           "company": "Cielo",
           "careerUrl": "https://careers.smartrecruiters.com/Cielo2",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2295,7 +2307,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Cielo",
@@ -2308,7 +2320,7 @@
           "company": "Avery Dennison",
           "careerUrl": "https://careers.smartrecruiters.com/AveryDennison",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2321,7 +2333,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Avery Dennison",
@@ -2334,18 +2346,18 @@
           "company": "Sika",
           "careerUrl": "https://careers.smartrecruiters.com/SikaAG",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-84": {
           "company": "Enviri",
           "careerUrl": "https://careers.smartrecruiters.com/EnviriCorporation",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2363,7 +2375,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Enviri",
@@ -2381,7 +2393,7 @@
           "company": "Louis Dreyfus Company",
           "careerUrl": "https://careers.smartrecruiters.com/LouisDreyfusCompany",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2394,7 +2406,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Louis Dreyfus Company",
@@ -2407,7 +2419,7 @@
           "company": "Informa",
           "careerUrl": "https://careers.smartrecruiters.com/InformaGroupPlc",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2420,7 +2432,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Informa",
@@ -2433,18 +2445,18 @@
           "company": "Egis",
           "careerUrl": "https://careers.smartrecruiters.com/EgisGroup",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-88": {
           "company": "QIMA",
           "careerUrl": "https://careers.smartrecruiters.com/QIMA",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2457,7 +2469,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "QIMA",
@@ -2470,7 +2482,7 @@
           "company": "Turner & Townsend",
           "careerUrl": "https://careers.smartrecruiters.com/TurnerTownsend",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2483,7 +2495,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Turner & Townsend",
@@ -2496,18 +2508,18 @@
           "company": "Konecranes",
           "careerUrl": "https://careers.smartrecruiters.com/Konecranes",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-91": {
           "company": "Renesas Electronics",
           "careerUrl": "https://careers.smartrecruiters.com/RenesasElectronics",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2520,7 +2532,7 @@
           "atsKinds": [
             "smart"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Renesas Electronics",
@@ -2533,29 +2545,29 @@
           "company": "Syngenta",
           "careerUrl": "https://careers.smartrecruiters.com/SyngentaGroup",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "source-94": {
           "company": "Gigamon",
           "careerUrl": "https://jobs.jobvite.com/gigamon",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "source-95": {
           "company": "Gen Digital",
           "careerUrl": "https://jobs.ashbyhq.com/gen-digital",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2568,7 +2580,7 @@
           "atsKinds": [
             "ashby"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Gen Digital",
@@ -2581,7 +2593,7 @@
           "company": "Accenture",
           "careerUrl": "https://www.accenture.com/in-en/careers/jobsearch?jk=&sb=1&vw=0&is_rj=0&pg=1",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "feed-unavailable",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2600,48 +2612,48 @@
           "atsKinds": [
             "workday"
           ],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": []
         },
         "directory-003b4cd21fa5": {
           "company": "Adidas",
           "careerUrl": "https://careers.adidas-group.com/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T15:19:32+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-15ebef2b052c": {
           "company": "ADP",
           "careerUrl": "https://tech.adp.com/en/careers/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T09:19:32+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "Skipped: robots disallow or robots could not be checked",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T21:19:32+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "directory-6835e50ccb50": {
           "company": "Agilysys NV LLC",
           "careerUrl": "https://www.agilysys.com/en/career/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-0dc321fc8cd5": {
           "company": "Alation",
           "careerUrl": "https://www.alation.com/careers/all-careers/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
-          "status": "feed-unavailable",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
+          "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
             {
@@ -2659,80 +2671,92 @@
           "atsKinds": [
             "workday"
           ],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00",
-          "validatedBoards": []
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
+          "validatedBoards": [
+            {
+              "company": "Alation",
+              "kind": "workday",
+              "host": "alation.wd503.myworkdayjobs.com",
+              "slug": "alation",
+              "site": "ExternalSite",
+              "searchTerms": [
+                "Chennai",
+                "remote India"
+              ]
+            }
+          ]
         },
         "directory-694e6964246f": {
           "company": "Altrata",
           "careerUrl": "https://altrata.com/careers",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-66300d3dc26f": {
           "company": "Amazon",
           "careerUrl": "https://amazon.jobs/content/en/job-categories/software-development?country%5B%5D=IN",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "ValueError",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-05T05:59:10+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "directory-d6afc9318c34": {
           "company": "American Express",
           "careerUrl": "https://www.americanexpress.com/en-us/careers/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-f5231742cd5a": {
           "company": "Angikul Cosmos",
           "careerUrl": "https://agnikul.in/#/career",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-3903728fbf0a": {
           "company": "Anthology",
           "careerUrl": "https://careers.anthology.com/search/jobs",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "Skipped: robots disallow or robots could not be checked",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-05T05:59:10+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "directory-5c79e8215ebc": {
           "company": "AntWorks",
           "careerUrl": "https://www.ant.works/careers/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-7e494afdeb74": {
           "company": "Appian",
           "careerUrl": "https://job-boards.greenhouse.io/appian?gh_src=ba4a216d1us&offices%5B%5D=89628",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2745,7 +2769,7 @@
           "atsKinds": [
             "greenhouse"
           ],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Appian",
@@ -2758,18 +2782,18 @@
           "company": "Arcadia",
           "careerUrl": "https://boards.greenhouse.io/arcadiacareers",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "HTTP 404",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-05T05:59:10+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "directory-baba804986e8": {
           "company": "Bank of America",
           "careerUrl": "https://careers.bankofamerica.com/en-us/job-search",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "feed-unavailable",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2788,14 +2812,14 @@
           "atsKinds": [
             "workday"
           ],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": []
         },
         "directory-a034320910f7": {
           "company": "Banyan Software",
           "careerUrl": "https://job-boards.greenhouse.io/banyansoftware/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "ats-linked",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2808,7 +2832,7 @@
           "atsKinds": [
             "greenhouse"
           ],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": [
             {
               "company": "Banyan Software",
@@ -2821,7 +2845,7 @@
           "company": "Barclays",
           "careerUrl": "https://search.jobs.barclays/search-jobs/Chennai%2C%20Tamil%20Nadu/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "feed-unavailable",
           "fetchStatus": "HTTP 200",
           "boards": [
@@ -2840,96 +2864,96 @@
           "atsKinds": [
             "workday"
           ],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00",
+          "nextCheckAt": "2026-12-06T23:09:49+00:00",
           "validatedBoards": []
         },
         "directory-8ed9a8063118": {
           "company": "BMW TechWorks India",
           "careerUrl": "https://careers-bmwtechworks.peoplestrong.com/job/joblist",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "HTTP 404",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-05T05:59:10+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "directory-cef56e0e304e": {
           "company": "BNP Paribas",
           "careerUrl": "https://group.bnpparibas/en/careers",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "Skipped: robots disallow or robots could not be checked",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-05T05:59:10+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "directory-70e0cafd801a": {
           "company": "BNY Mellon",
           "careerUrl": "https://www.bny.com/corporate/global/en/careers/work-with-us.html",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-69f7dd12afde": {
           "company": "BOT VFX",
           "careerUrl": "https://botvfx.com/jobs/",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-cba997fe722e": {
           "company": "Bounteous",
           "careerUrl": "https://www.bounteous.com/careers",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-5bdc5862d940": {
           "company": "Broadcom",
           "careerUrl": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "blocked-or-unavailable",
           "fetchStatus": "Skipped: robots disallow or robots could not be checked",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-05T05:59:10+00:00"
+          "nextCheckAt": "2026-12-07T05:09:49+00:00"
         },
         "directory-3f417faebb5f": {
           "company": "Bungee",
           "careerUrl": "https://bungeetech-talent.freshteam.com/jobs",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-fa2450832841": {
           "company": "Calibraint",
           "careerUrl": "https://www.calibraint.com/careers",
           "entryType": "career-page",
-          "checkedAt": "2026-12-04T17:59:10+00:00",
+          "checkedAt": "2026-12-06T17:09:49+00:00",
           "status": "needs-adapter",
           "fetchStatus": "HTTP 200",
           "boards": [],
           "atsKinds": [],
-          "nextCheckAt": "2026-12-04T23:59:10+00:00"
+          "nextCheckAt": "2026-12-06T23:09:49+00:00"
         },
         "directory-9993fcb2d1aa": {
           "company": "Caterpillar Inc",
@@ -9504,12 +9528,12 @@
           ]
         }
       },
-      "connectedCompanies": 52,
+      "connectedCompanies": 54,
       "blockedCompanies": 178,
       "adapterGaps": 450
     },
     "employerDiscovery": {
-      "checkedAt": "2026-12-06T12:28:43+00:00",
+      "checkedAt": "2026-12-06T17:10:02+00:00",
       "boards": 115,
       "newLeads": 0,
       "linkedEmployerRoutes": 0,
@@ -9524,10 +9548,10 @@
       "bufferShortfall": 18,
       "expansionLevel": 2,
       "boardsPlanned": 115,
-      "lastReplenishedAt": "2026-12-06T12:30:26+00:00",
-      "consecutiveShortfalls": 59,
+      "lastReplenishedAt": "2026-12-06T17:11:39+00:00",
+      "consecutiveShortfalls": 60,
       "status": "shortfall",
-      "nextCheckAfter": "2026-12-06T13:15:26+00:00"
+      "nextCheckAfter": "2026-12-06T17:56:39+00:00"
     },
     "reliability": {
       "observationDays": 7,
@@ -9809,17 +9833,25 @@
           "reviewedOpen": 17,
           "shortfall": 3,
           "newRelevantVacancies": 0
+        },
+        {
+          "checkedAt": "2026-12-06T17:11:39+00:00",
+          "status": "partial",
+          "sourceFailures": 35,
+          "reviewedOpen": 17,
+          "shortfall": 3,
+          "newRelevantVacancies": 0
         }
       ],
       "note": "Calendar-day observations use IST and real timestamps. Test simulations do not count. Review GitHub deployment history separately before accepting the trial."
     },
     "sharedPipeline": {
       "version": "1.0.0",
-      "checkedAt": "2026-12-06T12:29:24+00:00",
+      "checkedAt": "2026-12-06T17:10:36+00:00",
       "status": "partial",
       "boards": 115,
-      "workingSources": 78,
-      "sourceFailures": 37,
+      "workingSources": 80,
+      "sourceFailures": 35,
       "assessed": 8,
       "sources": [
         {
@@ -9828,7 +9860,7 @@
           "slug": "AECOM2",
           "site": "",
           "status": "Complete",
-          "postings": 428,
+          "postings": 429,
           "relevant": 0
         },
         {
@@ -9863,7 +9895,7 @@
           "kind": "workday",
           "slug": "alation",
           "site": "ExternalSite",
-          "status": "Partial career search; absence is not closure",
+          "status": "Search complete",
           "postings": 0,
           "relevant": 0
         },
@@ -9999,7 +10031,7 @@
           "slug": "cloudflare",
           "site": "",
           "status": "Complete",
-          "postings": 539,
+          "postings": 540,
           "relevant": 0
         },
         {
@@ -10422,7 +10454,7 @@
           "slug": "NielsenIQ",
           "site": "",
           "status": "Complete",
-          "postings": 89,
+          "postings": 84,
           "relevant": 2
         },
         {
@@ -10593,7 +10625,7 @@
           "slug": "samsara",
           "site": "",
           "status": "Complete",
-          "postings": 291,
+          "postings": 297,
           "relevant": 0
         },
         {
@@ -10754,7 +10786,7 @@
           "kind": "workday",
           "slug": "uniphore",
           "site": "Uniphore",
-          "status": "Partial career search; absence is not closure",
+          "status": "Search complete",
           "postings": 1,
           "relevant": 1
         },
@@ -11001,7 +11033,7 @@
       ],
       "roleLevel": "technical-lead",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -11123,7 +11155,7 @@
       ],
       "roleLevel": "individual",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -11243,7 +11275,7 @@
       "roleLevel": "individual",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-21",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -11363,7 +11395,7 @@
       ],
       "roleLevel": "individual",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -11485,7 +11517,7 @@
       "roleLevel": "individual",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-22",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -11606,7 +11638,7 @@
       "roleLevel": "individual",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-23",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -11726,7 +11758,7 @@
       "roleLevel": "individual",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-19",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "No matching vacancy plus usable application evidence; metadata or page fetch alone is insufficient",
       "availabilityHold": true,
@@ -11847,7 +11879,7 @@
       "roleLevel": "individual",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-22",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -11965,7 +11997,7 @@
       ],
       "roleLevel": "individual",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12087,7 +12119,7 @@
       "roleLevel": "technical-lead",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-23",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12207,7 +12239,7 @@
       "roleLevel": "technical-lead",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-20",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12329,7 +12361,7 @@
       "roleLevel": "individual",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-21",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12449,7 +12481,7 @@
       "roleLevel": "technical-lead",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-20",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12568,7 +12600,7 @@
       ],
       "roleLevel": "individual",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12689,7 +12721,7 @@
       "roleLevel": "manager",
       "locationEligibility": "chennai",
       "availabilityAttemptedOn": "2026-09-19",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12808,7 +12840,7 @@
       ],
       "roleLevel": "manager",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -12928,7 +12960,7 @@
       ],
       "roleLevel": "manager",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13049,7 +13081,7 @@
       ],
       "roleLevel": "manager",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13169,7 +13201,7 @@
       ],
       "roleLevel": "manager",
       "locationEligibility": "remote-india",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13290,7 +13322,7 @@
       ],
       "roleLevel": "individual",
       "locationEligibility": "remote-india",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13412,7 +13444,7 @@
       ],
       "roleLevel": "individual",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13533,7 +13565,7 @@
       ],
       "roleLevel": "individual",
       "locationEligibility": "chennai",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13599,7 +13631,7 @@
           "checkedOn": "2026-09-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13665,7 +13697,7 @@
           "checkedOn": "2026-09-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13731,7 +13763,7 @@
           "checkedOn": "2026-09-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13797,7 +13829,7 @@
           "checkedOn": "2026-09-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13863,7 +13895,7 @@
           "checkedOn": "2026-09-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13929,7 +13961,7 @@
           "checkedOn": "2026-09-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -13995,7 +14027,7 @@
           "checkedOn": "2026-09-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14061,7 +14093,7 @@
           "checkedOn": "2026-09-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14127,7 +14159,7 @@
           "checkedOn": "2026-09-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14259,7 +14291,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14325,7 +14357,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14391,7 +14423,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14457,7 +14489,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14523,7 +14555,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14589,7 +14621,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14655,10 +14687,10 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "open",
       "availabilityReason": "Matching exact JobPosting and application control found on the employer page",
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
       "availabilityHold": false,
       "availabilityEvidenceUrl": "https://www.accenture.com/ae-en/careers/jobdetails?id=ATCI-5548058-S2060225_en"
     },
@@ -14721,7 +14753,7 @@
           "checkedOn": "2026-09-23"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14787,7 +14819,7 @@
           "checkedOn": "2026-09-23"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -14898,7 +14930,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -15007,7 +15039,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -15115,7 +15147,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
       "availabilityHold": true,
@@ -15458,10 +15490,10 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "open",
       "availabilityReason": "Exact vacancy is published by the employer recruiting API with an application URL",
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
       "availabilityHold": false,
       "availabilityEvidenceUrl": "https://boards-api.greenhouse.io/v1/boards/yipitdata/jobs/6743082",
       "employerDescriptionHash": "f87bbaf67694b7f08b7c4cd6efd7d443996893277935812628fe6eee4a88a3f8",
@@ -15690,13 +15722,13 @@
           "checkedOn": "2026-11-06"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "open",
       "availabilityReason": "Exact published Ashby vacancy and matching application route",
       "availabilityHold": false,
       "availabilityEvidenceUrl": "https://api.ashbyhq.com/posting-api/job-board/ahl-saafai",
       "employerDescriptionHash": "d05fea6a8b9fdb162ca295ab43cb07f632466a34ea1692cf4928765490bf172c",
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
       "employerPostingId": "ea0fdc4d-336e-46df-9ed6-10539f6ff2e5",
       "employerBoard": {
         "kind": "ashby",
@@ -15914,7 +15946,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "No matching vacancy plus usable application evidence; metadata or page fetch alone is insufficient",
       "availabilityHold": true,
@@ -16025,7 +16057,7 @@
           "checkedOn": "2026-09-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Host not approved",
       "availabilityHold": true,
@@ -16133,8 +16165,8 @@
       ],
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/aristanetworks/postings/744000101650945",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "employerPostingId": "744000101650945",
@@ -16333,8 +16365,8 @@
       ],
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/rotork1/postings/744000151263670",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "employerPostingId": "744000151263670",
@@ -16888,8 +16920,8 @@
       "employerDescriptionHash": "24ff5305b6b28c3b7a88b0e4f5ad9ba1c18dfed9014da301cc273312fcfe11e5",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.lever.co/v0/postings/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
       "availabilityReason": "Exact vacancy is published by the employer recruiting API with an application URL",
       "employerPostingId": "e9c06b98-d7e5-4273-a092-45ca693b3ba5",
@@ -17005,8 +17037,8 @@
       "employerDescriptionHash": "8e6b320b689fa7e4e06ee71975ef6c1ed31cd782c216d20d36c4f532d62b72b1",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.lever.co/v0/postings/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
       "availabilityReason": "Exact vacancy is published by the employer recruiting API with an application URL",
       "employerPostingId": "2e1f81a5-9895-4e0b-902d-90efbdf46344",
@@ -17079,7 +17111,7 @@
           "checkedOn": "2026-09-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4465007006",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17145,7 +17177,7 @@
           "checkedOn": "2026-09-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4470029221",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17211,7 +17243,7 @@
           "checkedOn": "2026-09-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471447664",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17277,7 +17309,7 @@
           "checkedOn": "2026-09-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471422658",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17343,7 +17375,7 @@
           "checkedOn": "2026-09-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4364774600",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17409,7 +17441,7 @@
           "checkedOn": "2026-09-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4460171129",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17475,7 +17507,7 @@
           "checkedOn": "2026-09-30"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472461313",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17541,7 +17573,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4460976646",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17607,7 +17639,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4466210089",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17673,7 +17705,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471305484",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17739,7 +17771,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471096411",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17805,7 +17837,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4464868533",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17871,7 +17903,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4461764719",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -17937,7 +17969,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4467169894",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18003,7 +18035,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4470258028",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18069,7 +18101,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471094603",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18135,7 +18167,7 @@
           "checkedOn": "2026-10-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4473739202",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18201,7 +18233,7 @@
           "checkedOn": "2026-10-02"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471837909",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18267,7 +18299,7 @@
           "checkedOn": "2026-10-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472141102",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18333,7 +18365,7 @@
           "checkedOn": "2026-10-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471333186",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18399,7 +18431,7 @@
           "checkedOn": "2026-10-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4469678190",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18465,7 +18497,7 @@
           "checkedOn": "2026-10-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474190406",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18597,7 +18629,7 @@
           "checkedOn": "2026-10-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474125364",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18663,7 +18695,7 @@
           "checkedOn": "2026-10-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472826524",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18729,7 +18761,7 @@
           "checkedOn": "2026-10-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4466898928",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18795,7 +18827,7 @@
           "checkedOn": "2026-10-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472868319",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18861,7 +18893,7 @@
           "checkedOn": "2026-10-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4469727431",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18927,7 +18959,7 @@
           "checkedOn": "2026-10-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4469801956",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -18993,7 +19025,7 @@
           "checkedOn": "2026-10-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472436399",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19059,7 +19091,7 @@
           "checkedOn": "2026-10-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4473120120",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19125,7 +19157,7 @@
           "checkedOn": "2026-10-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4470682610",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19191,7 +19223,7 @@
           "checkedOn": "2026-10-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4463037631",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19507,7 +19539,7 @@
           "checkedOn": "2026-10-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474347146",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19573,7 +19605,7 @@
           "checkedOn": "2026-10-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4469687482",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19639,7 +19671,7 @@
           "checkedOn": "2026-10-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4463515794",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19705,7 +19737,7 @@
           "checkedOn": "2026-10-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474657949",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19771,7 +19803,7 @@
           "checkedOn": "2026-10-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4467552433",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19837,7 +19869,7 @@
           "checkedOn": "2026-10-08"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4476545363",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19903,7 +19935,7 @@
           "checkedOn": "2026-10-08"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4476369043",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -19969,7 +20001,7 @@
           "checkedOn": "2026-10-08"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475527854",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20035,7 +20067,7 @@
           "checkedOn": "2026-10-08"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472586715",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20101,7 +20133,7 @@
           "checkedOn": "2026-10-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474960656",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20167,7 +20199,7 @@
           "checkedOn": "2026-10-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472569822",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20233,7 +20265,7 @@
           "checkedOn": "2026-10-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474865610",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20299,7 +20331,7 @@
           "checkedOn": "2026-10-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472358505",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20365,7 +20397,7 @@
           "checkedOn": "2026-10-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474140561",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20431,7 +20463,7 @@
           "checkedOn": "2026-10-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4457719068",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20497,7 +20529,7 @@
           "checkedOn": "2026-10-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4470895606",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20563,7 +20595,7 @@
           "checkedOn": "2026-10-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477143259",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20629,7 +20661,7 @@
           "checkedOn": "2026-10-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4476243349",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20695,7 +20727,7 @@
           "checkedOn": "2026-10-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4473855365",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20761,7 +20793,7 @@
           "checkedOn": "2026-10-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474903134",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20827,7 +20859,7 @@
           "checkedOn": "2026-10-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475757710",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20893,7 +20925,7 @@
           "checkedOn": "2026-10-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4467510095",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -20959,7 +20991,7 @@
           "checkedOn": "2026-10-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478507660",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21025,7 +21057,7 @@
           "checkedOn": "2026-10-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478386352",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21091,7 +21123,7 @@
           "checkedOn": "2026-10-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4467875927",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21157,7 +21189,7 @@
           "checkedOn": "2026-10-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474969766",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21223,7 +21255,7 @@
           "checkedOn": "2026-10-14"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477987152",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21289,7 +21321,7 @@
           "checkedOn": "2026-10-14"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478769437",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21355,7 +21387,7 @@
           "checkedOn": "2026-10-14"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4463020415",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21421,7 +21453,7 @@
           "checkedOn": "2026-10-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4464464945",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21487,7 +21519,7 @@
           "checkedOn": "2026-10-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471505645",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21553,7 +21585,7 @@
           "checkedOn": "2026-10-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477106912",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21619,7 +21651,7 @@
           "checkedOn": "2026-10-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478793469",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21685,7 +21717,7 @@
           "checkedOn": "2026-10-17"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477509121",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21751,7 +21783,7 @@
           "checkedOn": "2026-10-17"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478400682",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21817,7 +21849,7 @@
           "checkedOn": "2026-10-17"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475685532",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21883,7 +21915,7 @@
           "checkedOn": "2026-10-17"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474140560",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -21949,7 +21981,7 @@
           "checkedOn": "2026-10-17"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478861655",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22015,7 +22047,7 @@
           "checkedOn": "2026-10-17"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478787512",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22081,7 +22113,7 @@
           "checkedOn": "2026-10-17"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475287245",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22147,7 +22179,7 @@
           "checkedOn": "2026-10-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4479064556",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22213,7 +22245,7 @@
           "checkedOn": "2026-10-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471093281",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22279,7 +22311,7 @@
           "checkedOn": "2026-10-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4469011496",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22345,7 +22377,7 @@
           "checkedOn": "2026-10-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478237252",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22411,7 +22443,7 @@
           "checkedOn": "2026-10-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478225748",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22477,7 +22509,7 @@
           "checkedOn": "2026-10-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478231422",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22543,7 +22575,7 @@
           "checkedOn": "2026-10-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4455139502",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22609,7 +22641,7 @@
           "checkedOn": "2026-10-20"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4479360038",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22789,8 +22821,8 @@
       "employerDescriptionHash": "bc8a96f1f5430121ab9486acc6589ae22aec110ec653c068b996ae61c1ae278a",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/microstrategy1/postings/744000160447929",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "employerPostingId": "744000160447929",
@@ -22863,7 +22895,7 @@
           "checkedOn": "2026-10-21"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478902123",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22929,7 +22961,7 @@
           "checkedOn": "2026-10-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4470267901",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -22995,7 +23027,7 @@
           "checkedOn": "2026-10-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480211468",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -23061,7 +23093,7 @@
           "checkedOn": "2026-10-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475272938",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -23127,7 +23159,7 @@
           "checkedOn": "2026-10-22"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4476817576",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -23388,8 +23420,8 @@
       "employerDescriptionHash": "55617eec52ce8c68d35a16b011b785a7a6b72825b150b8b2e076e408b7eff081",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/sutherland/postings/744000152345930",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "employerPostingId": "744000152345930",
@@ -23508,8 +23540,8 @@
       "employerDescriptionHash": "fde5c94539682a8ae8ab0edeb60ae7d414caa6647ad38dfd27c2b7e845421ebd",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.ashbyhq.com/posting-api/job-board/pod-network",
       "availabilityReason": "Exact published Ashby vacancy and matching application route",
       "employerPostingId": "60fffc28-e1ed-45f9-aca0-b38f6535df5b",
@@ -23704,7 +23736,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://hp.wd5.myworkdayjobs.com/wday/cxs/hp/ExternalCareerSite/job/Chennai-Tamil-Nadu-India/Quality-Engineer---Surface-Mount-Technology_3165344-2",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "employerPostingId": "3165344",
@@ -23831,7 +23863,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/job/Chennai-India/Hardware-Test-Automation-Engineer_148517",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "employerPostingId": "148517",
@@ -23959,7 +23991,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-05T11:27:20+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Chennai-India/Software-Quality-Engineer---Automation---AI_2641371",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "employerPostingId": "2641371",
@@ -24085,7 +24117,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-04T11:30:19+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Chennai-India/Engr--Software-QA-2_2640389",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "employerPostingId": "2640389",
@@ -24170,7 +24202,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-25T02:32:11+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/job/Chennai/Embedded-SW-Quality-Test-Engineer_R5052000-2",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "employerPostingId": "R5052000",
@@ -24365,8 +24397,8 @@
       "employerDescriptionHash": "85bfe78e399ab25d18fd9266bbad6e9d141610b962ac6b4f28a18ebcf6974e97",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/sikaag/postings/744000147221199",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "discoveryEligible": false,
@@ -24601,7 +24633,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-10-30T10:25:41+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://careers.hcltech.com/job/Senior-Test-Lead/152770-en_US",
       "availabilityReason": "No matching vacancy plus usable application evidence; metadata or page fetch alone is insufficient",
       "discoveryEligible": true
@@ -24713,7 +24745,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-02T06:06:52+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://careers.hcltech.com/job/Senior-Test-Lead/156220-en_US",
       "availabilityReason": "No matching vacancy plus usable application evidence; metadata or page fetch alone is insufficient",
       "discoveryEligible": true
@@ -24828,7 +24860,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-10-23T00:00:21+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://careers.hcltech.com/job/Senior-Test-Lead-Software-Testing%2C-Jira%2C-Python/151870-en_US",
       "availabilityReason": "No matching vacancy plus usable application evidence; metadata or page fetch alone is insufficient",
       "discoveryEligible": true
@@ -25027,7 +25059,7 @@
           "checkedOn": "2026-10-23"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4479433509",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25093,7 +25125,7 @@
           "checkedOn": "2026-10-23"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475279474",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25216,8 +25248,8 @@
       "employerDescriptionHash": "5658a2558b5cd75bde634ca56cd4f3073e8ca4165ac34a2b783f5422312cc5e9",
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:28:43+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:02+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://uniphore.wd503.myworkdayjobs.com/wday/cxs/uniphore/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "discoveryEligible": true,
@@ -25349,8 +25381,8 @@
       "employerDescriptionHash": "b5daca2e5a07a6f1e53280e94864e0ba69f2003de87133bca7d94f27b5caf5c1",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.ashbyhq.com/posting-api/job-board/bidgely-inc",
       "availabilityReason": "Exact published Ashby vacancy and matching application route",
       "discoveryEligible": true,
@@ -25425,7 +25457,7 @@
           "checkedOn": "2026-10-24"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480609526",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25490,7 +25522,7 @@
           "checkedOn": "2026-10-24"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482446275",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25555,7 +25587,7 @@
           "checkedOn": "2026-10-24"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477500526",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25685,7 +25717,7 @@
           "checkedOn": "2026-10-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475422446",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25750,7 +25782,7 @@
           "checkedOn": "2026-10-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481926184",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25815,7 +25847,7 @@
           "checkedOn": "2026-10-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480954805",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25880,7 +25912,7 @@
           "checkedOn": "2026-10-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481637261",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -25945,7 +25977,7 @@
           "checkedOn": "2026-10-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4474269710",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -26010,7 +26042,7 @@
           "checkedOn": "2026-10-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477249287",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -26075,7 +26107,7 @@
           "checkedOn": "2026-10-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://careers.hcltech.com/job/Senior-Test-Lead/172350-en_US",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "No matching vacancy plus usable application evidence; metadata or page fetch alone is insufficient",
@@ -26188,7 +26220,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-12-04T04:45:32+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://synnex.wd5.myworkdayjobs.com/wday/cxs/synnex/tdsynnexcareers/job/Chennai-India/StreamOne-Quality-engineer_R52091",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "discoveryEligible": true,
@@ -26315,7 +26347,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-05T06:48:32+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://synnex.wd5.myworkdayjobs.com/wday/cxs/synnex/tdsynnexcareers/job/Chennai-India/StreamOne-Quality-engineer_R52066",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "discoveryEligible": true,
@@ -26532,7 +26564,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "lastConfirmedOpenAt": "2026-11-02T01:04:52+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityHold": true,
       "availabilityEvidenceUrl": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Test-Engineer---BA4_JR-0000086366-1",
       "assessmentMethod": "rules-v1-full-description",
@@ -26781,7 +26813,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-10-27T06:31:28+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ElsevierJobs/job/Chennai/Quality-Engineer-II_R113892",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -26908,7 +26940,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-10-26T06:16:39+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ElsevierJobs/job/Chennai/Senior-Quality-Test-Engineer-II_R118447",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -27025,7 +27057,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-10-26T08:29:53+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/ElsevierJobs/job/Chennai/Quality-Test-Engineer-II_R118583",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -27285,7 +27317,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-10-26T06:16:39+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://relx.wd3.myworkdayjobs.com/wday/cxs/relx/RiskSolutions/job/Chennai/Senior-Quality-Test-Engineer_R105027",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -27370,7 +27402,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://lnw.wd5.myworkdayjobs.com/wday/cxs/lnw/LightWonderExternalCareers/job/Chennai-India/Senior-QA-Engineer---Software_R322648-1",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -27494,7 +27526,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/job/CHENNAI-IND/Quality-Engineer-II_R0158885",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -27621,7 +27653,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/job/CHENNAI-IND/Senior-Software-Quality-Engineer_R0158884",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -27748,7 +27780,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/job/CHENNAI-IND/Senior-Software-Quality-Engineer_R0158881",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -27877,7 +27909,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-10-26T06:16:39+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://transunion.wd5.myworkdayjobs.com/wday/cxs/transunion/TransUnion/job/Chennai/Lead-Engineer--Quality-Assurance_19042115",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -28002,7 +28034,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-12-01T21:54:09+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/job/IND---Chennai-Neville-Towers/Senior-Software-Quality-Assurance-Analyst--SAP-Finance---CFIN-_R0059579",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -28196,7 +28228,7 @@
           "checkedOn": "2026-10-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478237253",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28326,7 +28358,7 @@
           "checkedOn": "2026-10-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481359615",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28391,7 +28423,7 @@
           "checkedOn": "2026-10-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480750990",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28456,7 +28488,7 @@
           "checkedOn": "2026-10-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4479849349",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28521,7 +28553,7 @@
           "checkedOn": "2026-10-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471276845",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28586,7 +28618,7 @@
           "checkedOn": "2026-10-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477092242",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28777,8 +28809,8 @@
       "employerDescriptionHash": "97ed87c14336a731e3e1d466a54611eaec9402cb5ec4acbc16bb6026cb7e60cb",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/rotork1/postings/744000157962179",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "locationEligibility": "chennai",
@@ -28850,7 +28882,7 @@
           "checkedOn": "2026-10-28"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482759177",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28915,7 +28947,7 @@
           "checkedOn": "2026-10-28"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480944861",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -28980,7 +29012,7 @@
           "checkedOn": "2026-10-28"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481140319",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29165,7 +29197,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480612477",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29230,7 +29262,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483524535",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29295,7 +29327,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482994376",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29360,7 +29392,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477388593",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29425,7 +29457,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481684442",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29490,7 +29522,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481186864",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29555,7 +29587,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481887210",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29620,7 +29652,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478855744",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29685,7 +29717,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://careers.hcltech.com/job/SDET-Senior-Test-Lead/148732-en_US",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "No matching vacancy plus usable application evidence; metadata or page fetch alone is insufficient",
@@ -29793,7 +29825,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-12-04T09:20:35+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Automation-test-engineer_JR-0000121766",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -29874,7 +29906,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478852690",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -29939,7 +29971,7 @@
           "checkedOn": "2026-10-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483257242",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30004,7 +30036,7 @@
           "checkedOn": "2026-10-30"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482283817",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30069,7 +30101,7 @@
           "checkedOn": "2026-10-30"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484727744",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30199,7 +30231,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483027936",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30264,7 +30296,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4473961682",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30329,7 +30361,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484286468",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30394,7 +30426,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482886646",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30459,7 +30491,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483680224",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30524,7 +30556,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484447025",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30589,7 +30621,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481315567",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30654,7 +30686,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483152139",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30719,7 +30751,7 @@
           "checkedOn": "2026-10-31"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484020266",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -30835,7 +30867,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-02T11:38:42+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/job/Chennai-India/Sr-Software-QA-Engineer_148689-1",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -31045,7 +31077,7 @@
           "checkedOn": "2026-11-02"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4472568905",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -31240,7 +31272,7 @@
           "checkedOn": "2026-11-02"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483556520",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -31305,7 +31337,7 @@
           "checkedOn": "2026-11-02"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483632231",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -31370,7 +31402,7 @@
           "checkedOn": "2026-11-02"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475958659",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -31439,7 +31471,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-24T07:22:38+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://onemagnify.wd5.myworkdayjobs.com/wday/cxs/onemagnify/OneMagnify_Careers/job/Chennai/Senior-Quality-Engineer_R2361",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -31560,9 +31592,9 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-05T03:31:52+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://genesys.wd1.myworkdayjobs.com/wday/cxs/genesys/Genesys/job/Chennai-Flexible/PS-Consultant---QA_JR112714-1",
-      "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
+      "availabilityReason": "Employer career data unavailable: HTTP 403",
       "locationEligibility": "chennai",
       "roleLevel": "individual",
       "discoveryEligible": true,
@@ -31677,12 +31709,12 @@
         }
       ],
       "employerDescriptionHash": "54bebe3924a6dfa9dedc05370c5f1866a5246152adcffa6268ce542f8f67066b",
-      "availabilityStatus": "unconfirmed",
+      "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://genesys.wd1.myworkdayjobs.com/wday/cxs/genesys/Genesys/job/Chennai-Flexible/Senior-QA-Engineer---ServiceNow_JR111308-1",
-      "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
+      "availabilityReason": "Exact employer career record explicitly permits applications",
       "locationEligibility": "chennai",
       "roleLevel": "individual",
       "discoveryEligible": true,
@@ -31761,7 +31793,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482892457",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -31826,7 +31858,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484151121",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -31891,7 +31923,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486802784",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -31956,7 +31988,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486485718",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32021,7 +32053,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4485434058",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32086,7 +32118,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486007818",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32151,7 +32183,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4485465692",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32216,7 +32248,7 @@
           "checkedOn": "2026-11-03"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484654534",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32530,7 +32562,7 @@
           "checkedOn": "2026-11-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4485432479",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32761,7 +32793,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-06T02:51:38+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://logitech.wd5.myworkdayjobs.com/wday/cxs/logitech/Logitech/job/Chennai-India/Sr-Software-QA-Engineer_148722",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -32844,7 +32876,7 @@
           "checkedOn": "2026-11-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483608876",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32909,7 +32941,7 @@
           "checkedOn": "2026-11-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486327802",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -32974,7 +33006,7 @@
           "checkedOn": "2026-11-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482494493",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33039,7 +33071,7 @@
           "checkedOn": "2026-11-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481888168",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33104,7 +33136,7 @@
           "checkedOn": "2026-11-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484594851",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33169,7 +33201,7 @@
           "checkedOn": "2026-11-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4482529419",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33234,7 +33266,7 @@
           "checkedOn": "2026-11-07"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486033866",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33333,8 +33365,8 @@
       "employerDescriptionHash": "3f5d5b5580f7c6fff5ac5e610ff6d050e4e70ffb743bda266b047ebd52309885",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/boschgroup/postings/744000160534670",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "locationEligibility": "chennai",
@@ -33409,7 +33441,7 @@
           "checkedOn": "2026-11-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480020084",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33474,7 +33506,7 @@
           "checkedOn": "2026-11-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478233389",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33539,7 +33571,7 @@
           "checkedOn": "2026-11-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480783678",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33604,7 +33636,7 @@
           "checkedOn": "2026-11-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483036107",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -33669,7 +33701,7 @@
           "checkedOn": "2026-11-10"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://boards-api.greenhouse.io/v1/boards/platformscience/jobs/8034495003",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "API did not establish an exact published vacancy",
@@ -33916,9 +33948,9 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-23T06:26:57+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://genesys.wd1.myworkdayjobs.com/wday/cxs/genesys/Genesys/job/Virtual-Office-Tamil-Nadu/Staff-Automation-Engineer--Platform-Engineering_JR112860-1",
-      "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
+      "availabilityReason": "Employer career data unavailable: HTTP 403",
       "locationEligibility": "chennai",
       "roleLevel": "individual",
       "discoveryEligible": true,
@@ -33997,7 +34029,7 @@
           "checkedOn": "2026-11-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480616168",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34062,7 +34094,7 @@
           "checkedOn": "2026-11-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475406681",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34127,7 +34159,7 @@
           "checkedOn": "2026-11-11"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486834217",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34322,7 +34354,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4488015715",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34387,11 +34419,11 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://careers.hcltech.com/job/Senior-Test-Lead/158939-en_US",
       "availabilityStatus": "open",
       "availabilityReason": "Matching exact JobPosting and application control found on the employer page",
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
       "availabilityHold": false
     },
     {
@@ -34453,7 +34485,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4443875384",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34518,7 +34550,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4488316325",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34583,7 +34615,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487645222",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34648,7 +34680,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4485541307",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34713,7 +34745,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487885804",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34778,7 +34810,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487658420",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34843,7 +34875,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4488152603",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34908,7 +34940,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487472502",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -34973,7 +35005,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487277340",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35038,7 +35070,7 @@
           "checkedOn": "2026-11-12"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480152252",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35228,7 +35260,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-12-01T21:54:09+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://onemagnify.wd5.myworkdayjobs.com/wday/cxs/onemagnify/OneMagnify_Careers/job/Chennai/Senior-Quality-Engineer_R2398",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -35306,7 +35338,7 @@
           "checkedOn": "2026-11-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486856032",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35371,7 +35403,7 @@
           "checkedOn": "2026-11-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4488424121",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35436,7 +35468,7 @@
           "checkedOn": "2026-11-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4479415983",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35501,7 +35533,7 @@
           "checkedOn": "2026-11-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4490006807",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35566,7 +35598,7 @@
           "checkedOn": "2026-11-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4486970736",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35631,7 +35663,7 @@
           "checkedOn": "2026-11-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4475199544",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35696,7 +35728,7 @@
           "checkedOn": "2026-11-13"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4485178653",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -35808,8 +35840,8 @@
       "employerDescriptionHash": "39128e03a077976391e2e38742f846ebda0a6fbe23fe80bca1bab2cfd3a1af91",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.ashbyhq.com/posting-api/job-board/junipersquare",
       "availabilityReason": "Exact published Ashby vacancy and matching application route",
       "locationEligibility": "remote-india",
@@ -36029,7 +36061,7 @@
           "checkedOn": "2026-11-14"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487500240",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -36094,7 +36126,7 @@
           "checkedOn": "2026-11-14"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4476697580",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -36439,7 +36471,7 @@
           "checkedOn": "2026-11-15"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487961831",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -36504,7 +36536,7 @@
           "checkedOn": "2026-11-15"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4483389067",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -36569,7 +36601,7 @@
           "checkedOn": "2026-11-15"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4479974669",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -36634,7 +36666,7 @@
           "checkedOn": "2026-11-15"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4479436380",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -36750,10 +36782,10 @@
           "checkedOn": "2026-11-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityStatus": "open",
       "availabilityReason": "Exact vacancy is published by the employer recruiting API with an application URL",
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
       "availabilityHold": false,
       "availabilityEvidenceUrl": "https://boards-api.greenhouse.io/v1/boards/insurityindia/jobs/4456447009",
       "employerDescriptionHash": "d5749dd657a597d236adbd114e8268338187f121e394f363bdda7256f8943ac3",
@@ -36974,7 +37006,7 @@
           "checkedOn": "2026-11-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4480198253",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37039,7 +37071,7 @@
           "checkedOn": "2026-11-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4490355624",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37104,7 +37136,7 @@
           "checkedOn": "2026-11-16"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489858312",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37169,7 +37201,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4491267018",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37234,7 +37266,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4490294550",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37364,7 +37396,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489575487",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37429,7 +37461,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489539337",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37758,7 +37790,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-11-30T06:01:38+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://ncr.wd1.myworkdayjobs.com/wday/cxs/ncr/ext_apac/job/CHENNAI-IND/Senior-Quality-Engineer_R0159131",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -37839,7 +37871,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489430018",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37904,7 +37936,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4481452287",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -37969,7 +38001,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4488188541",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38034,7 +38066,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489431158",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38099,7 +38131,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4478513093",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38164,7 +38196,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487717912",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38229,7 +38261,7 @@
           "checkedOn": "2026-11-18"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489757331",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38294,7 +38326,7 @@
           "checkedOn": "2026-11-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489569034",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38359,7 +38391,7 @@
           "checkedOn": "2026-11-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4490840316",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38424,7 +38456,7 @@
           "checkedOn": "2026-11-19"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489477255",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38489,7 +38521,7 @@
           "checkedOn": "2026-11-21"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4452993693",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38554,7 +38586,7 @@
           "checkedOn": "2026-11-21"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4477991284",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38619,7 +38651,7 @@
           "checkedOn": "2026-11-21"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484828456",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -38881,8 +38913,8 @@
       "employerDescriptionHash": "254fd75f222a949bca9fd16e03bb1dde76d129781432fa08cd823dc505d20e4c",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/nielseniq/postings/744000165234795",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "locationEligibility": "chennai",
@@ -39003,7 +39035,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": true,
       "lastConfirmedOpenAt": "2026-12-01T21:54:09+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/job/Chennai-India/Software-Engineer_2643187",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -39086,7 +39118,7 @@
           "checkedOn": "2026-11-25"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4491380357",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -39207,8 +39239,8 @@
       "employerDescriptionHash": "cfaee2e2142795f741794e69b9c871cba1afa5a1e461c85b7d8f2264c92c441c",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.lever.co/v0/postings/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
       "availabilityReason": "Exact vacancy is published by the employer recruiting API with an application URL",
       "locationEligibility": "chennai",
@@ -39283,7 +39315,7 @@
           "checkedOn": "2026-11-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4458955527",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -39348,7 +39380,7 @@
           "checkedOn": "2026-11-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4471126652",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -39413,7 +39445,7 @@
           "checkedOn": "2026-11-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4490366661",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -39724,7 +39756,7 @@
           "checkedOn": "2026-11-26"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4494331205",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40029,7 +40061,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487384561",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40094,7 +40126,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4492017367",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40159,7 +40191,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4494953049",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40224,7 +40256,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4487387540",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40289,7 +40321,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4495295111",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40354,7 +40386,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4492839262",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40419,7 +40451,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4494912475",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40484,7 +40516,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4495035070",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40549,7 +40581,7 @@
           "checkedOn": "2026-11-27"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4494722576",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40614,7 +40646,7 @@
           "checkedOn": "2026-11-29"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4488249936",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40739,7 +40771,7 @@
           "checkedOn": "2026-12-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4490044627",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40804,7 +40836,7 @@
           "checkedOn": "2026-12-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4493788854",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40869,7 +40901,7 @@
           "checkedOn": "2026-12-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4494287749",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40934,7 +40966,7 @@
           "checkedOn": "2026-12-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4484625903",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -40999,7 +41031,7 @@
           "checkedOn": "2026-12-01"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4488510262",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41127,7 +41159,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/job/Bangalore-Karnataka/Senior-Software-Test-Engineer-4_R0000366607",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -41210,7 +41242,7 @@
           "checkedOn": "2026-12-02"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4489553469",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41324,8 +41356,8 @@
       "employerDescriptionHash": "028b0fa153ef65acad36fece75a716c9ef8d79435dd7aab119da04c961ee6af1",
       "availabilityStatus": "open",
       "availabilityHold": false,
-      "lastConfirmedOpenAt": "2026-12-06T12:29:29+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "lastConfirmedOpenAt": "2026-12-06T17:10:39+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://api.smartrecruiters.com/v1/companies/nielseniq/postings/744000164723729",
       "availabilityReason": "Exact active SmartRecruiters vacancy with matching application route",
       "locationEligibility": "chennai",
@@ -41400,7 +41432,7 @@
           "checkedOn": "2026-12-02"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4491084566",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41515,7 +41547,7 @@
       "availabilityStatus": "unconfirmed",
       "availabilityHold": false,
       "lastConfirmedOpenAt": "2026-12-06T00:07:07+00:00",
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/job/Bangalore-Karnataka/Senior-Software-Engineer--AWS-DevOps-Engineer-_R0000356331-1",
       "availabilityReason": "Employer career data unavailable: Robots disallow or unavailable",
       "locationEligibility": "chennai",
@@ -41598,7 +41630,7 @@
           "checkedOn": "2026-12-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4494485596",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41663,7 +41695,7 @@
           "checkedOn": "2026-12-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4498167546",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41728,7 +41760,7 @@
           "checkedOn": "2026-12-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4494285536",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41793,7 +41825,7 @@
           "checkedOn": "2026-12-04"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4490279047",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41858,7 +41890,7 @@
           "checkedOn": "2026-12-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4498187268",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41923,7 +41955,7 @@
           "checkedOn": "2026-12-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4497612462",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
@@ -41988,7 +42020,7 @@
           "checkedOn": "2026-12-05"
         }
       ],
-      "availabilityCheckedAt": "2026-12-06T12:29:29+00:00",
+      "availabilityCheckedAt": "2026-12-06T17:10:39+00:00",
       "availabilityEvidenceUrl": "https://www.linkedin.com/jobs/view/4497392247",
       "availabilityStatus": "unconfirmed",
       "availabilityReason": "Skipped: robots disallow or robots could not be checked",
