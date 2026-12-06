@@ -158,15 +158,21 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-06T01:17:15+00:00",
+    "checkedAt": "2026-12-06T18:17:45+00:00",
     "scanDateIst": "2026-12-06",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 45081,
-    "candidateCount": 20,
-    "sourceFailures": 6,
+    "examined": 45660,
+    "candidateCount": 22,
+    "sourceFailures": 2,
     "candidates": [
+      {
+        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
+        "company": "MicroStrategy",
+        "title": "Quality Engineer, Senior",
+        "location": "Chennai, , India"
+      },
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
         "company": "YipitData",
@@ -174,10 +180,16 @@
         "location": "India Remote"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
-        "company": "MicroStrategy",
-        "title": "Quality Engineer, Senior",
-        "location": "Chennai, , India"
+        "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
+        "company": "Extreme Networks",
+        "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
+        "location": "Chennai, India"
+      },
+      {
+        "url": "https://jobs.lever.co/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
+        "company": "Extreme Networks",
+        "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
+        "location": "Chennai, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
@@ -196,18 +208,6 @@
         "company": "Arista Networks",
         "title": "Software Test Engineer (Wi-Fi)",
         "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
-        "company": "Extreme Networks",
-        "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
-        "location": "Chennai, India"
-      },
-      {
-        "url": "https://jobs.lever.co/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
-        "company": "Extreme Networks",
-        "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
-        "location": "Chennai, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165234795-senior-software-test-engineer-manual-automation-with-playwright",
@@ -246,22 +246,22 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
       },
       {
-        "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
-        "company": "Platform Science",
-        "title": "Software Development Engineer in Test",
-        "location": "Chennai, Tamil Nadu, India"
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
+        "company": "Bosch Group",
+        "title": "IN_RBIN_Deputy Manager_Sales Quality Warranty",
+        "location": "Chennai, TAMILNADU, India, Remote"
       },
       {
-        "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
-        "company": "Insurity India",
-        "title": "Manager, QA",
-        "location": "Remote - India"
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160534670-senior-engineer-assistant-manager-product-quality-engineer-chip-power-tools-plant",
+        "company": "Bosch Group",
+        "title": "Senior Engineer / Assistant Manager - Product Quality Engineer (Chip - Power Tools Plant)",
+        "location": "Chennai, TN, India"
       },
       {
         "url": "https://jobs.ashbyhq.com/netgear/bc2fb26b-43ef-44d5-9813-b33601fb1af6",
@@ -276,16 +276,28 @@
         "location": "Chennai, India · Chennai"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
-        "company": "Bosch Group",
-        "title": "IN_RBIN_Deputy Manager_Sales Quality Warranty",
-        "location": "Chennai, TAMILNADU, India, Remote"
+        "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
+        "company": "Insurity India",
+        "title": "Manager, QA",
+        "location": "Remote - India"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160534670-senior-engineer-assistant-manager-product-quality-engineer-chip-power-tools-plant",
-        "company": "Bosch Group",
-        "title": "Senior Engineer / Assistant Manager - Product Quality Engineer (Chip - Power Tools Plant)",
-        "location": "Chennai, TN, India"
+        "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
+        "company": "Platform Science",
+        "title": "Software Development Engineer in Test",
+        "location": "Chennai, Tamil Nadu, India"
+      },
+      {
+        "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Chennai-India/Hardware-Test-Automation-Engineer_148517",
+        "company": "Logitech",
+        "title": "Hardware Test Automation Engineer",
+        "location": "Chennai, India"
+      },
+      {
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
       }
     ]
   },
