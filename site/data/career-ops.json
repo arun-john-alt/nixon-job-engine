@@ -158,14 +158,14 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-07T06:55:02+00:00",
-    "scanDateIst": "2026-12-07",
+    "checkedAt": "2026-12-07T23:20:20+00:00",
+    "scanDateIst": "2026-12-08",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 45025,
-    "candidateCount": 18,
-    "sourceFailures": 6,
+    "examined": 45018,
+    "candidateCount": 20,
+    "sourceFailures": 5,
     "candidates": [
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
@@ -204,6 +204,12 @@
         "location": "Chennai, India"
       },
       {
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165802469-senior-engineer-qa-test-automation-playwright",
+        "company": "NielsenIQ",
+        "title": "Senior Engineer (QA - Test Automation, Playwright)",
+        "location": "Chennai, TN, India"
+      },
+      {
         "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164723729-senior-software-test-engineer-java-selenium-playwright",
         "company": "NielsenIQ",
         "title": "Senior Software Test Engineer (Java, Selenium/ Playwright)",
@@ -234,10 +240,10 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
@@ -274,6 +280,12 @@
         "company": "Bosch Group",
         "title": "Senior Engineer / Assistant Manager - Product Quality Engineer (Chip - Power Tools Plant)",
         "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
       }
     ]
   },
