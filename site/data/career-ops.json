@@ -158,21 +158,15 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-07T00:42:04+00:00",
+    "checkedAt": "2026-12-07T06:55:02+00:00",
     "scanDateIst": "2026-12-07",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 45077,
-    "candidateCount": 21,
-    "sourceFailures": 5,
+    "examined": 45025,
+    "candidateCount": 18,
+    "sourceFailures": 6,
     "candidates": [
-      {
-        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
-        "company": "MicroStrategy",
-        "title": "Quality Engineer, Senior",
-        "location": "Chennai, , India"
-      },
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
         "company": "YipitData",
@@ -180,16 +174,10 @@
         "location": "India Remote"
       },
       {
-        "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
-        "company": "Extreme Networks",
-        "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
-        "location": "Chennai, India"
-      },
-      {
-        "url": "https://jobs.lever.co/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
-        "company": "Extreme Networks",
-        "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
-        "location": "Chennai, India"
+        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
+        "company": "MicroStrategy",
+        "title": "Quality Engineer, Senior",
+        "location": "Chennai, , India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
@@ -204,16 +192,16 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/AristaNetworks/744000101650945-software-test-engineer-wi-fi",
-        "company": "Arista Networks",
-        "title": "Software Test Engineer (Wi-Fi)",
-        "location": "Chennai, TN, India"
+        "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
+        "company": "Extreme Networks",
+        "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
+        "location": "Chennai, India"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165234795-senior-software-test-engineer-manual-automation-with-playwright",
-        "company": "NielsenIQ",
-        "title": "Senior Software Test Engineer (Manual + Automation with Playwright)",
-        "location": "Chennai, TN, India"
+        "url": "https://jobs.lever.co/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
+        "company": "Extreme Networks",
+        "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
+        "location": "Chennai, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000164723729-senior-software-test-engineer-java-selenium-playwright",
@@ -258,12 +246,6 @@
         "location": "Chennai, Tamil Nadu, India"
       },
       {
-        "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
-        "company": "Insurity India",
-        "title": "Manager, QA",
-        "location": "Remote - India"
-      },
-      {
         "url": "https://jobs.ashbyhq.com/netgear/bc2fb26b-43ef-44d5-9813-b33601fb1af6",
         "company": "NETGEAR",
         "title": "Engineer II, System validation Test - Insight QA",
@@ -276,10 +258,10 @@
         "location": "Chennai, India · Chennai"
       },
       {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
+        "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
+        "company": "Insurity India",
+        "title": "Manager, QA",
+        "location": "Remote - India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
