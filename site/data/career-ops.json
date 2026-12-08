@@ -158,38 +158,20 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-07T23:20:20+00:00",
+    "checkedAt": "2026-12-08T05:17:38+00:00",
     "scanDateIst": "2026-12-08",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 45018,
-    "candidateCount": 20,
-    "sourceFailures": 5,
+    "examined": 45085,
+    "candidateCount": 21,
+    "sourceFailures": 4,
     "candidates": [
-      {
-        "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
-        "company": "YipitData",
-        "title": "Senior SDET",
-        "location": "India Remote"
-      },
       {
         "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
         "company": "MicroStrategy",
         "title": "Quality Engineer, Senior",
         "location": "Chennai, , India"
-      },
-      {
-        "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
-        "company": "Rotork",
-        "title": "Senior Supplier Quality & Development Engineer",
-        "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://jobs.smartrecruiters.com/Rotork1/744000151263670-test-development-engineer",
-        "company": "Rotork",
-        "title": "Test Development Engineer",
-        "location": "Chennai, TN, India"
       },
       {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
@@ -202,6 +184,24 @@
         "company": "Extreme Networks",
         "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
         "location": "Chennai, India"
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
+        "company": "YipitData",
+        "title": "Senior SDET",
+        "location": "India Remote"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
+        "company": "Rotork",
+        "title": "Senior Supplier Quality & Development Engineer",
+        "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/Rotork1/744000151263670-test-development-engineer",
+        "company": "Rotork",
+        "title": "Test Development Engineer",
+        "location": "Chennai, TN, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165802469-senior-engineer-qa-test-automation-playwright",
@@ -228,6 +228,12 @@
         "location": "Chennai, TN, India"
       },
       {
+        "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Chennai-India/Hardware-Test-Automation-Engineer_148517",
+        "company": "Logitech",
+        "title": "Hardware Test Automation Engineer",
+        "location": "Chennai, India"
+      },
+      {
         "url": "https://jobs.smartrecruiters.com/QIMA/744000074491587-quality-inspector",
         "company": "QIMA",
         "title": "Quality Inspector",
@@ -244,6 +250,12 @@
         "company": "Uniphore",
         "title": "Senior Staff Software Engineer (SDET)",
         "location": "India - Bangalore · India - Chennai"
+      },
+      {
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
@@ -280,12 +292,6 @@
         "company": "Bosch Group",
         "title": "Senior Engineer / Assistant Manager - Product Quality Engineer (Chip - Power Tools Plant)",
         "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
       }
     ]
   },
