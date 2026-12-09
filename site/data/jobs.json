@@ -36750,7 +36750,7 @@
       "locationEligibility": "remote-india",
       "location": "Remote, India",
       "workModel": "Fully remote India",
-      "experience": "5+ QA years recommended; QA team leadership required",
+      "experience": "5+ years of people management recommended; U.S. P&C insurance experience required",
       "requisition": "4456447009",
       "applyUrl": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
       "linkedinUrl": null,
@@ -36761,43 +36761,44 @@
       "verification": "live",
       "verificationNote": "Exact vacancy is published by the employer recruiting API with an application URL. Application submission was not attempted.",
       "analysisStatus": "reviewed",
-      "reviewNote": "Full employer description compared with confirmed QA and people-management evidence. Match is a weighted evidence heuristic, not an ATS result. Work-hour and travel acceptance are unconfirmed; Career Ops separately rates this 3.8/5 with Low evidence confidence.",
+      "reviewNote": "Full employer description rechecked on 9 Dec 2026. Responsibilities now focus on people, customer operations, bureau content, utilization and delivery. Career Ops rates this 3.0/5 with Low confidence.",
       "score": [
         {
           "name": "Responsibilities",
           "weight": 35,
-          "points": 32,
-          "reason": "QA strategy, regression, root cause and people leadership align; hiring and appraisal ownership need confirmation."
+          "points": 15,
+          "reason": "People leadership transfers; bureau-content operations, utilization and financial delivery ownership are not established."
         },
         {
           "name": "Tools and automation",
           "weight": 20,
-          "points": 15,
-          "reason": "Test automation and workflow experience transfer; qTest is not evidenced."
+          "points": 3,
+          "reason": "Current description does not establish Python, Selenium, Robot or QA automation responsibilities."
         },
         {
           "name": "Experience and seniority",
           "weight": 20,
-          "points": 18,
-          "reason": "Approximately 9.5 dated IT years plus four-person automation and ten-person management align with the recommended 5+ years."
+          "points": 13,
+          "reason": "Ten-person management is documented; five years of people-management tenure is not confirmed."
         },
         {
           "name": "Industry",
           "weight": 15,
-          "points": 6,
-          "reason": "Insurance software is a new domain; U.S. P&C knowledge is preferred."
+          "points": 4,
+          "reason": "Required U.S. property-and-casualty insurance experience is not documented."
         },
         {
           "name": "Location",
           "weight": 10,
           "points": 10,
-          "reason": "Role-specific application explicitly confirms permanent remote India; Eastern hours and travel remain checks."
+          "reason": "Remote India is advertised; hours, travel and generic hybrid wording need confirmation."
         }
       ],
-      "summary": "Insurance-software QA management with confirmed automation and people-leadership overlap. Requires U.S. Eastern hours; confirm travel expectations and compensation.",
+      "summary": "People and delivery management for insurance systems. U.S. property-and-casualty experience is required; QA strategy and automation responsibilities are no longer stated in the description.",
       "hardGaps": [
-        "U.S. Eastern business-hours availability and approximately 10\u201330% travel require candidate confirmation.",
-        "U.S. property-and-casualty insurance and qTest experience are not evidenced; both are preferred."
+        "Required U.S. property-and-casualty insurance experience is not documented.",
+        "Five years of people-management tenure, financial ownership and insurance customer operations are not confirmed.",
+        "U.S. Eastern hours and 10\u201330% travel require confirmation."
       ],
       "benefits": [],
       "risks": [
@@ -36805,9 +36806,9 @@
         "Role-specific application confirms permanent remote India; generic benefits text mentions hybrid work. Confirm arrangement and travel."
       ],
       "questions": [
-        "Can Nixon commit to full-time U.S. Eastern business hours and the stated travel expectations?",
-        "Does annual total CTC reach \u20b925 lakh, with what fixed/variable split?",
-        "Is insurance-domain or qTest experience essential on joining?"
+        "Is the position primarily QA leadership or insurance customer operations?",
+        "Is prior U.S. P&C experience mandatory?",
+        "What are the annual total CTC, work hours, travel and permanent remote arrangements?"
       ],
       "salary": {
         "kind": "unknown",
@@ -36825,18 +36826,12 @@
       },
       "ats": {
         "supported": [
-          "QA team leadership",
-          "Python",
-          "Selenium",
-          "Jenkins",
-          "Git",
-          "Test planning",
-          "Regression testing",
-          "API testing"
+          "People management"
         ],
         "confirm": [
-          "qTest",
           "U.S. property-and-casualty insurance",
+          "Five years of people-management tenure",
+          "Financial and utilization ownership",
           "U.S. Eastern hours and travel"
         ],
         "unsupported": []
@@ -36846,9 +36841,9 @@
         {
           "label": "Employer full description and application route",
           "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
-          "scope": "QA manager requirements, permanent remote India, U.S. Eastern hours and travel; salary not disclosed.",
-          "asOf": "2026-11-16",
-          "checkedOn": "2026-11-16"
+          "scope": "People and delivery management; required U.S. P&C experience; hours and travel; salary undisclosed.",
+          "asOf": "2026-12-09",
+          "checkedOn": "2026-12-09"
         }
       ],
       "availabilityCheckedAt": "2026-12-09T05:12:59+00:00",
@@ -36857,7 +36852,7 @@
       "lastConfirmedOpenAt": "2026-12-09T05:12:59+00:00",
       "availabilityHold": false,
       "availabilityEvidenceUrl": "https://boards-api.greenhouse.io/v1/boards/insurityindia/jobs/4456447009",
-      "employerDescriptionHash": "d5749dd657a597d236adbd114e8268338187f121e394f363bdda7256f8943ac3",
+      "employerDescriptionHash": "1737f43add93ea06472b778df051713c853ac53345885cc656b49d39a6808f88",
       "employerPostingId": "4456447009",
       "employerBoard": {
         "kind": "greenhouse",

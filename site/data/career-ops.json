@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "evaluatedAt": "2026-12-08",
+  "evaluatedAt": "2026-12-09",
   "upstream": {
     "repository": "https://github.com/career-ops-hq/career-ops",
     "commit": "2d6ed587e60cbb1aaaac7e3dd4a9f5b7b46a26af",
@@ -296,15 +296,15 @@
     ]
   },
   "evaluation": {
-    "checkedAt": "2026-12-08T05:19:42+00:00",
-    "scanCheckedAt": "2026-12-08T05:17:38+00:00",
+    "checkedAt": "2026-12-09T05:12:30+00:00",
+    "scanCheckedAt": "2026-12-09T05:14:21+00:00",
     "status": "completed",
     "candidateCount": 21,
     "recommended": 1,
-    "considerWithGaps": 14,
+    "considerWithGaps": 13,
     "excluded": 6,
-    "blocked": 0,
-    "method": "All current candidate descriptions and exact application evidence independently refreshed. Prior five-dimension assessments and separate weighted matches retained only for unchanged description hashes and confirmed profile facts. New NielsenIQ Playwright and newly verified Logitech hardware automation roles independently assessed with explicit skill and scope gaps. Unknown salary and team culture remain explicit. Source errors and missing feed entries do not establish closure.",
+    "blocked": 1,
+    "method": "Full employer descriptions and exact application evidence independently refreshed. Prior five-dimension assessments and separate weighted matches retained only for unchanged description hashes and confirmed profile facts. Unknown salary, culture and actual skill gaps remain explicit. Missing scanner entries and failed source checks do not establish closure. Discovery and evaluation times are separate.",
     "outcomes": [
       {
         "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
@@ -313,9 +313,20 @@
         "location": "Chennai, , India",
         "status": "consider-with-gaps",
         "reason": "Requires hands-on AI/ML component testing and backend validation; AI/ML testing and Pytest/TestNG experience are not evidenced. The current requisition asks for 8+ years, is an individual contributor role and requires five onsite days, 11:30 AM–8:30 PM IST.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
         "descriptionHash": "bc8a96f1f5430121ab9486acc6589ae22aec110ec653c068b996ae61c1ae278a",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
+      },
+      {
+        "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
+        "company": "YipitData",
+        "title": "Senior SDET",
+        "status": "recommended",
+        "reason": "Python, Robot Framework, Selenium, API testing and test-strategy ownership align with the full description. Remote India is explicit. Performance tools remain a gap; this is an IC role and the data-product domain is new.",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
+        "descriptionHash": "f87bbaf67694b7f08b7c4cd6efd7d443996893277935812628fe6eee4a88a3f8",
+        "location": "India Remote"
       },
       {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
@@ -324,9 +335,9 @@
         "location": "Chennai, India",
         "status": "consider-with-gaps",
         "reason": "Networking and Python overlap; hands-on cloud, Kubernetes, distributed-system debugging and network-security depth are not established. The advertised 4–8 years is below approximately 9.5 dated IT years.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
         "descriptionHash": "24ff5305b6b28c3b7a88b0e4f5ad9ba1c18dfed9014da301cc273312fcfe11e5",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
         "url": "https://jobs.lever.co/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
@@ -335,20 +346,9 @@
         "location": "Chennai, India",
         "status": "consider-with-gaps",
         "reason": "Python, Robot, Jenkins and telecom testing transfer; BGP/EVPN/VXLAN, data-centre IP fabrics and 5G validation expertise are not established.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
         "descriptionHash": "8e6b320b689fa7e4e06ee71975ef6c1ed31cd782c216d20d36c4f532d62b72b1",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
-      },
-      {
-        "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
-        "company": "YipitData",
-        "title": "Senior SDET",
-        "status": "recommended",
-        "reason": "Python, Robot Framework, Selenium, API testing and test-strategy ownership align with the full description. Remote India is explicit. Performance tools remain a gap; this is an IC role and the data-product domain is new.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
-        "descriptionHash": "f87bbaf67694b7f08b7c4cd6efd7d443996893277935812628fe6eee4a88a3f8",
-        "location": "India Remote"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
         "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
@@ -357,8 +357,8 @@
         "location": "Chennai, TN, India",
         "status": "out-of-scope",
         "reason": "Supplier/manufacturing quality, casting, forging, GD&T, NDE and metallurgical testing require mechanical-engineering expertise. This is not a software QA vacancy.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
         "descriptionHash": "97ed87c14336a731e3e1d466a54611eaec9402cb5ec4acbc16bb6026cb7e60cb"
       },
       {
@@ -368,9 +368,9 @@
         "location": "Chennai, TN, India",
         "status": "consider-with-gaps",
         "reason": "Python and technical leadership transfer, but specialist LabVIEW, NI TestStand and instrumentation requirements are not evidenced.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
         "descriptionHash": "5c881b3349011458290697754ff277c6604e46444378fba5048ef4837176bb5f",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
         "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165802469-senior-engineer-qa-test-automation-playwright",
@@ -379,8 +379,8 @@
         "location": "Chennai, TN, India",
         "status": "consider-with-gaps",
         "reason": "Test strategy, REST API checks, CI/CD integration, debugging and technical coaching align with documented testing and team leadership. Hands-on Playwright framework ownership is required and unconfirmed. The 6–10 year band fits approximately 9.5 dated IT years, but this is a hands-on technical lead role without stated people management. Annual total CTC and team culture are unknown.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
         "descriptionHash": "b92e0cd015b22cd706a293132a7fda2e4a9928dd35a693f44b2c1615a6e702c6"
       },
       {
@@ -390,9 +390,20 @@
         "location": "Chennai, TN, India",
         "status": "consider-with-gaps",
         "reason": "The 8+ year technical-lead scope, automation frameworks, Selenium, API testing, Jenkins/CI and mentoring align partly. Strong Java, TypeScript or JavaScript programming is required and unconfirmed. Leading practical AI-assisted test-impact and regression initiatives is not established by introductory GenAI exposure. Playwright is an alternative to Selenium, not a mandatory missing skill. This is a hands-on cross-team technical role without stated people management.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
         "descriptionHash": "028b0fa153ef65acad36fece75a716c9ef8d79435dd7aab119da04c961ee6af1"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165936729-performance-testing-module-lead-testing",
+        "company": "Sopra Steria",
+        "title": "Performance Testing Module Lead-Testing",
+        "location": "Chennai, Tamil Nadu, , India",
+        "status": "consider-with-gaps",
+        "reason": "Chennai is eligible and REST/API testing overlaps, but the role requires substantial JMeter performance testing, distributed load generation and workload modelling that are not documented. The stated 4–6 years is below approximately 9.5 dated IT years; 1 PM–10 PM availability is unconfirmed.",
+        "reviewedAt": "2026-12-09T05:15:08+00:00",
+        "descriptionHash": "92a0900def035aa59990afc2cd55783537bb917d8dab1acd6d59e1457d3a9691",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
         "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162021055-salesforce-testing",
@@ -402,8 +413,8 @@
         "status": "consider-with-gaps",
         "reason": "Requires 3+ years Salesforce testing, Copado DevOps/CRT and Salesforce data-model/SOQL expertise, none confirmed. API and regression testing transfer, but the 4–6-year IC band and services employer do not match the senior manager/product-company priorities.",
         "descriptionHash": "c0e6299fd43bdfa13b75aee443750e520967d2b4ce9921654d7589f9a76c906d",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
-        "reviewedAt": "2026-12-08T05:16:56+00:00"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00"
       },
       {
         "url": "https://jobs.smartrecruiters.com/SikaAG/744000147221199-sr-executive-assistant-manager-qa-qc",
@@ -412,20 +423,9 @@
         "location": "Chennai, TN, India",
         "status": "out-of-scope",
         "reason": "Physical merchandise inspection or chemical/manufacturing QA; not software testing.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
         "descriptionHash": "85bfe78e399ab25d18fd9266bbad6e9d141610b962ac6b4f28a18ebcf6974e97",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
-      },
-      {
-        "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Chennai-India/Hardware-Test-Automation-Engineer_148517",
-        "company": "Logitech",
-        "title": "Hardware Test Automation Engineer",
-        "location": "Chennai, India",
-        "status": "consider-with-gaps",
-        "reason": "Python test automation, Git and documented integration testing transfer, but the role requires electronics fundamentals, test-bench wiring, circuit debugging and lab-instrument proficiency that are unconfirmed. Pytest is preferred, not mandatory. The advertised 3–6-year support/learning scope is below approximately 9.5 dated IT years and lacks people management. Compensation is undisclosed.",
-        "reviewedAt": "2026-12-08T05:19:42+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:18:49+00:00",
-        "descriptionHash": "150f71361677234627db0d126e28a8cc27b899eba8028b01c2b12140f28d72bc"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
         "url": "https://jobs.smartrecruiters.com/QIMA/744000074491587-quality-inspector",
@@ -434,9 +434,9 @@
         "location": "Chennai, TN, India",
         "status": "out-of-scope",
         "reason": "Physical merchandise inspection or chemical/manufacturing QA; not software testing.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
         "descriptionHash": "964fadb3f853f208e4627aef356e1d6080ec5387cfae6eba687eab7fe34f3fd4",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
         "url": "https://jobs.smartrecruiters.com/QIMA/744000034920685-quality-inspector",
@@ -445,75 +445,20 @@
         "location": "Chennai, TN, India",
         "status": "out-of-scope",
         "reason": "Physical merchandise inspection or chemical/manufacturing QA; not software testing.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
         "descriptionHash": "f32542a8d40212874440d3d80739f842de3bf6e1768caa10f825dddc7fa16157",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai",
-        "status": "consider-with-gaps",
-        "reason": "9+ years and Python fit; production foundation-model, RAG and AI testing strategy requirements are not evidenced.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "descriptionHash": "5658a2558b5cd75bde634ca56cd4f3073e8ca4165ac34a2b783f5422312cc5e9",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
-      },
-      {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai",
-        "status": "consider-with-gaps",
-        "reason": "Selenium, REST APIs, Git, Jenkins and QA ownership transfer. Selenium with willingness to move to Playwright is explicitly acceptable; Playwright is not an automatic blocker. Required TypeScript/JavaScript, C# reading, strong SQL and demonstrated real-project coding-agent use are unconfirmed. The 4-6-year individual-contributor band is below the manager target; annual total CTC is unknown.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
-        "descriptionHash": "cfaee2e2142795f741794e69b9c871cba1afa5a1e461c85b7d8f2264c92c441c"
-      },
-      {
-        "status": "consider-with-gaps",
-        "reason": "API/UI testing, Selenium, CI and connected-device quality transfer. Strong Java and native/hybrid mobile automation expertise are not confirmed. Advertised 3–5 years is below approximately 9.5 dated IT years; this is an IC role with India/US-hours overlap and unknown annual total CTC.",
-        "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
-        "company": "Platform Science",
-        "title": "Software Development Engineer in Test",
-        "location": "Chennai, Tamil Nadu, India",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
-        "descriptionHash": "cca18302b6a51cf9aec0b364f82d321a866dda6f17898cdbd30e11d9c1637576"
-      },
-      {
-        "url": "https://jobs.ashbyhq.com/netgear/bc2fb26b-43ef-44d5-9813-b33601fb1af6",
-        "company": "NETGEAR",
-        "title": "Engineer II, System validation Test - Insight QA",
-        "location": "Chennai, India · Chennai",
-        "status": "consider-with-gaps",
-        "reason": "Python, Selenium, REST APIs, Git, CI/CD and network QA align. The advertised 3-5-year Engineer II individual-contributor role is below the approximately 9.5-year experience and manager target. Hands-on cloud telemetry, database validation and specific packet-analysis tools are unconfirmed; Playwright is an alternative to confirmed Selenium, not a mandatory gap.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
-        "descriptionHash": "856253ec4e7771fd308b8f8d4d7f555a6821c00530f586dee801063fd19eefaf"
-      },
-      {
-        "url": "https://jobs.ashbyhq.com/netgear/5f6a17a0-ddbf-4638-9c37-6ec3b618a253",
-        "company": "NETGEAR",
-        "title": "Sr System Validation Engineer",
-        "location": "Chennai, India · Chennai",
-        "status": "consider-with-gaps",
-        "reason": "Python, Robot Framework, REST APIs, networking and infotainment validation transfer. Five years specifically validating Embedded Linux, strong Linux/systemd expertise, SNMP, PDU relay/outlet control and brown-out testing are unconfirmed. Senior individual-contributor scope offers no confirmed people management.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
-        "descriptionHash": "e50588d14cd1f0b6563cb9d39963304c2e7bfb8ff78ae6942e1304946f29674f"
-      },
-      {
-        "url": "https://job-boards.greenhouse.io/insurityindia/jobs/4456447009",
-        "company": "Insurity India",
-        "title": "Manager, QA",
-        "location": "Remote - India",
-        "status": "consider-with-gaps",
-        "reason": "QA people leadership and automation fit, and the application explicitly permits permanent remote India. Full-time U.S. Eastern hours and 10–30% travel need candidate agreement; insurance domain and qTest are preferred but unconfirmed. Salary is unknown.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "descriptionHash": "d5749dd657a597d236adbd114e8268338187f121e394f363bdda7256f8943ac3",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00"
+        "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Chennai-India/Hardware-Test-Automation-Engineer_148517",
+        "company": "Logitech",
+        "title": "Hardware Test Automation Engineer",
+        "location": "Chennai, India",
+        "status": "blocked",
+        "reason": "The employer page could not be independently read because robots access was disallowed or unavailable. This is an access limitation, not evidence of closure; no full-description rating assigned.",
+        "reviewedAt": "2026-12-09T05:15:08+00:00",
+        "descriptionHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
@@ -522,8 +467,8 @@
         "location": "Chennai, TAMILNADU, India, Remote",
         "status": "out-of-scope",
         "reason": "Automotive customer-quality and warranty management requires vehicle/engine diagnostics, engine and brake systems, warranty claims and settlements, a relevant B.E. and 11+ years. Software QA and people leadership transfer only partly; these specialist requirements and degree equivalence are unconfirmed, and approximately 9.5 dated IT years is below the stated minimum. This is not a software QA management role.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
         "descriptionHash": "1b363d309ab165fb214f3760c9ef5de9e088f9704f2d2437b85c2e742935f661"
       },
       {
@@ -533,9 +478,64 @@
         "location": "Chennai, TN, India",
         "status": "out-of-scope",
         "reason": "Power-tools manufacturing quality requires mechanical engineering, plant/project quality, production-line audits and VDA 6.3 certification. Those requirements are not supported by the confirmed software QA profile.",
-        "reviewedAt": "2026-12-08T05:16:56+00:00",
-        "availabilityCheckedAt": "2026-12-08T05:15:22+00:00",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
         "descriptionHash": "3f5d5b5580f7c6fff5ac5e610ff6d050e4e70ffb743bda266b047ebd52309885"
+      },
+      {
+        "status": "consider-with-gaps",
+        "reason": "API/UI testing, Selenium, CI and connected-device quality transfer. Strong Java and native/hybrid mobile automation expertise are not confirmed. Advertised 3–5 years is below approximately 9.5 dated IT years; this is an IC role with India/US-hours overlap and unknown annual total CTC.",
+        "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
+        "company": "Platform Science",
+        "title": "Software Development Engineer in Test",
+        "location": "Chennai, Tamil Nadu, India",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
+        "descriptionHash": "cca18302b6a51cf9aec0b364f82d321a866dda6f17898cdbd30e11d9c1637576"
+      },
+      {
+        "url": "https://jobs.ashbyhq.com/netgear/bc2fb26b-43ef-44d5-9813-b33601fb1af6",
+        "company": "NETGEAR",
+        "title": "Engineer II, System validation Test - Insight QA",
+        "location": "Chennai, India · Chennai",
+        "status": "consider-with-gaps",
+        "reason": "Python, Selenium, REST APIs, Git, CI/CD and network QA align. The advertised 3-5-year Engineer II individual-contributor role is below the approximately 9.5-year experience and manager target. Hands-on cloud telemetry, database validation and specific packet-analysis tools are unconfirmed; Playwright is an alternative to confirmed Selenium, not a mandatory gap.",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
+        "descriptionHash": "856253ec4e7771fd308b8f8d4d7f555a6821c00530f586dee801063fd19eefaf"
+      },
+      {
+        "url": "https://jobs.ashbyhq.com/netgear/5f6a17a0-ddbf-4638-9c37-6ec3b618a253",
+        "company": "NETGEAR",
+        "title": "Sr System Validation Engineer",
+        "location": "Chennai, India · Chennai",
+        "status": "consider-with-gaps",
+        "reason": "Python, Robot Framework, REST APIs, networking and infotainment validation transfer. Five years specifically validating Embedded Linux, strong Linux/systemd expertise, SNMP, PDU relay/outlet control and brown-out testing are unconfirmed. Senior individual-contributor scope offers no confirmed people management.",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
+        "descriptionHash": "e50588d14cd1f0b6563cb9d39963304c2e7bfb8ff78ae6942e1304946f29674f"
+      },
+      {
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai",
+        "status": "consider-with-gaps",
+        "reason": "9+ years and Python fit; production foundation-model, RAG and AI testing strategy requirements are not evidenced.",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "descriptionHash": "5658a2558b5cd75bde634ca56cd4f3073e8ca4165ac34a2b783f5422312cc5e9",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00"
+      },
+      {
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai",
+        "status": "consider-with-gaps",
+        "reason": "Selenium, REST APIs, Git, Jenkins and QA ownership transfer. Selenium with willingness to move to Playwright is explicitly acceptable; Playwright is not an automatic blocker. Required TypeScript/JavaScript, C# reading, strong SQL and demonstrated real-project coding-agent use are unconfirmed. The 4-6-year individual-contributor band is below the manager target; annual total CTC is unknown.",
+        "reviewedAt": "2026-12-09T05:12:30+00:00",
+        "availabilityCheckedAt": "2026-12-09T05:15:08+00:00",
+        "descriptionHash": "cfaee2e2142795f741794e69b9c871cba1afa5a1e461c85b7d8f2264c92c441c"
       }
     ]
   }
