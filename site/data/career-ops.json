@@ -158,13 +158,13 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-10T09:18:25+00:00",
-    "scanDateIst": "2026-12-10",
+    "checkedAt": "2026-12-11T03:31:12+00:00",
+    "scanDateIst": "2026-12-11",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 44893,
-    "candidateCount": 20,
+    "examined": 44882,
+    "candidateCount": 21,
     "sourceFailures": 5,
     "candidates": [
       {
@@ -172,18 +172,6 @@
         "company": "YipitData",
         "title": "Senior SDET",
         "location": "India Remote"
-      },
-      {
-        "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
-        "company": "Extreme Networks",
-        "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
-        "location": "Chennai, India"
-      },
-      {
-        "url": "https://jobs.lever.co/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
-        "company": "Extreme Networks",
-        "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
-        "location": "Chennai, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
@@ -204,6 +192,12 @@
         "location": "Chennai, TN, India"
       },
       {
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166460470-senior-software-engineer-qa-playwright-python-bdd-framework-pluto-framework-ci-cd-api-testing",
+        "company": "NielsenIQ",
+        "title": "Senior Software Engineer - QA (Playwright, Python, BDD Framework, Pluto framework, CI/CD, API testing)",
+        "location": "Chennai, TN, India"
+      },
+      {
         "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000165802469-senior-engineer-qa-test-automation-playwright",
         "company": "NielsenIQ",
         "title": "Senior Engineer (QA - Test Automation, Playwright)",
@@ -214,6 +208,18 @@
         "company": "NielsenIQ",
         "title": "Senior Software Test Engineer (Java, Selenium/ Playwright)",
         "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
+        "company": "Extreme Networks",
+        "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
+        "location": "Chennai, India"
+      },
+      {
+        "url": "https://jobs.lever.co/extremenetworks/2e1f81a5-9895-4e0b-902d-90efbdf46344",
+        "company": "Extreme Networks",
+        "title": "SR QA SW ENGINEER 10381- Layer2/Layer3 Protocol Testing- Python /Data Center Networking",
+        "location": "Chennai, India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165936729-performance-testing-module-lead-testing",
@@ -246,10 +252,10 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
@@ -270,10 +276,10 @@
         "location": "Chennai, India · Chennai"
       },
       {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
