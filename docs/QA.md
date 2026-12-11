@@ -353,3 +353,13 @@ Reconciled the current 21-candidate queue with fresh complete employer descripti
 The latest live pool has 19 reviewed, confirmed matches and five pending assessments, one below the minimum. Seven-day observations still record shortfalls and source errors on every observed date. Further source searches found indexed Drivetrain Lead SDET/QA Manager and Infiniti QA Lead prospects; neither was counted without current full employer evidence, exact application availability and scanner provenance. No geography or skill requirements were silently broadened.
 
 All 54 Node and 114 Python tests passed during this resumed check; source code was unchanged afterward. Dataset validation and the public-only build/privacy gate passed after final reconciliation. Bundled Chromium checked Career Ops, navigation and details at 1440px and 390px using a temporary local server, with no page errors or horizontal overflow. Full reports remain outside the repository. No Sivanesh workflow was inspected or changed.
+
+## 11 Dec 2026: mr.x interface adaptation
+
+- Adopted mr.x's Archivo type, cobalt navigation, paper reading surface and company grouping for Nixon's QA, automation and management search.
+- Preserved weighted match calculations, Chennai/remote India filters, annual CTC gates, independent Career Ops ratings, private tracking and resume approval controls.
+- Added the employer description reader from mr.x. Requests go only to approved public ATS endpoints, omit credentials and verify the exact vacancy. Unsupported or failed requests show an explicit fallback without changing availability. Sanitized descriptions keep lists, headings and links while excluding executable content, forms and media.
+- Browser checks at 320, 390, 820 and 1280 px: company groups, role selection, return navigation, Chennai filtering (10 current matches), save action, Career Ops, Sources, Settings, overview/pay/evidence tabs and long-description scrolling. No horizontal overflow at phone widths; no navigation-label overflow at 320 px. Fixed the mobile sticky-tab offset and made expanded filters flow with the page.
+- Full employer descriptions loaded for Greenhouse (Insurity and YipitData) and SmartRecruiters (MicroStrategy). Console error log was empty during the final desktop check.
+- Impeccable's detector identified small navigation labels and contrast risks. Increased functional text to at least 11 px and scoped paper/blue text colors and active hover states. Visual checks followed those changes.
+- Node tests, Python tests, dataset validation and public build/privacy gate passed. Employer description availability remains dependent on the employer's public feed and browser CORS policy.

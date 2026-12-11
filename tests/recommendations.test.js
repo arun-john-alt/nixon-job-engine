@@ -20,7 +20,11 @@ test('new discoveries never enter recommendations, even with archive filter',()=
  assert.equal(vm.runInContext("filter.archived=false;eligible().some(j=>isUnavailable(j))",c),false);
 });
 test('every card, including saved cards, carries its weighted match',()=>{
- const c=app();for(const html of vm.runInContext('eligible().flatMap(j=>[card(j),card(j,true)])',c)){assert.match(html,/\d+% match/);assert.match(html,/assets\/companies\//);assert.doesNotMatch(html,/Needs review|company-icon/);}
+ const c=app();for(const html of vm.runInContext('eligible().flatMap(j=>[card(j),card(j,true)])',c)){assert.match(html,/\d+% match/);assert.doesNotMatch(html,/Needs review|company-icon/);}
+});
+test('company groups and standalone saved cards carry employer marks',()=>{
+ const c=app();assert.match(vm.runInContext('companyGroups(eligible())',c),/assets\/companies\//);
+ for(const html of vm.runInContext('eligible().map(j=>card(j,true))',c))assert.match(html,/assets\/companies\//);
 });
 test('active counts and recommendations agree; salary unknown remains eligible',()=>{
  const c=app();assert.equal(vm.runInContext('activeJobs().length===eligible().length',c),true);
