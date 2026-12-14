@@ -158,14 +158,14 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-13T17:46:18+00:00",
-    "scanDateIst": "2026-12-13",
+    "checkedAt": "2026-12-14T06:27:07+00:00",
+    "scanDateIst": "2026-12-14",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 44769,
+    "examined": 44693,
     "candidateCount": 19,
-    "sourceFailures": 4,
+    "sourceFailures": 5,
     "candidates": [
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
@@ -246,6 +246,12 @@
         "location": "Chennai"
       },
       {
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
+      },
+      {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
         "company": "Platform Science",
         "title": "Software Development Engineer in Test",
@@ -262,12 +268,6 @@
         "company": "NETGEAR",
         "title": "Sr System Validation Engineer",
         "location": "Chennai, India · Chennai"
-      },
-      {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
