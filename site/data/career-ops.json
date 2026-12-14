@@ -158,15 +158,27 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-14T07:20:55+00:00",
+    "checkedAt": "2026-12-14T08:14:28+00:00",
     "scanDateIst": "2026-12-14",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 44692,
+    "examined": 44741,
     "candidateCount": 18,
     "sourceFailures": 5,
     "candidates": [
+      {
+        "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
+        "company": "YipitData",
+        "title": "Senior SDET",
+        "location": "India Remote"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
+        "company": "MicroStrategy",
+        "title": "Quality Engineer, Senior",
+        "location": "Chennai, , India"
+      },
       {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
         "company": "Extreme Networks",
@@ -180,18 +192,6 @@
         "location": "Chennai, India"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
-        "company": "MicroStrategy",
-        "title": "Quality Engineer, Senior",
-        "location": "Chennai, , India"
-      },
-      {
-        "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
-        "company": "YipitData",
-        "title": "Senior SDET",
-        "location": "India Remote"
-      },
-      {
         "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
         "company": "Rotork",
         "title": "Senior Supplier Quality & Development Engineer",
@@ -201,6 +201,12 @@
         "url": "https://jobs.smartrecruiters.com/Rotork1/744000151263670-test-development-engineer",
         "company": "Rotork",
         "title": "Test Development Engineer",
+        "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/NielsenIQ/744000166884500-senior-software-engineer-qa-playwright-python-bdd-framework-pluto-framework-ci-cd-api-testing",
+        "company": "NielsenIQ",
+        "title": "Senior Software Engineer - QA (Playwright, Python, BDD Framework, Pluto framework, CI/CD, API testing)",
         "location": "Chennai, TN, India"
       },
       {
@@ -256,12 +262,6 @@
         "company": "NETGEAR",
         "title": "Sr System Validation Engineer",
         "location": "Chennai, India · Chennai"
-      },
-      {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
