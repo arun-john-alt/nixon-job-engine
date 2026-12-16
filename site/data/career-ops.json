@@ -158,14 +158,14 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-16T05:03:25+00:00",
+    "checkedAt": "2026-12-16T06:24:41+00:00",
     "scanDateIst": "2026-12-16",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 41806,
-    "candidateCount": 19,
-    "sourceFailures": 5,
+    "examined": 41770,
+    "candidateCount": 18,
+    "sourceFailures": 6,
     "candidates": [
       {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
@@ -220,12 +220,6 @@
         "company": "Sika",
         "title": "Sr. Executive / Assistant Manager QA/QC",
         "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/QIMA/744000074491587-quality-inspector",
