@@ -158,14 +158,14 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-18T06:38:50+00:00",
+    "checkedAt": "2026-12-18T07:40:45+00:00",
     "scanDateIst": "2026-12-18",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 41824,
-    "candidateCount": 20,
-    "sourceFailures": 5,
+    "examined": 41806,
+    "candidateCount": 19,
+    "sourceFailures": 6,
     "candidates": [
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
@@ -232,12 +232,6 @@
         "company": "QIMA",
         "title": "Quality Inspector",
         "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
