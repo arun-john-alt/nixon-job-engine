@@ -158,14 +158,14 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-20T09:00:43+00:00",
+    "checkedAt": "2026-12-20T10:02:26+00:00",
     "scanDateIst": "2026-12-20",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 42049,
-    "candidateCount": 20,
-    "sourceFailures": 2,
+    "examined": 41793,
+    "candidateCount": 19,
+    "sourceFailures": 5,
     "candidates": [
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
@@ -198,12 +198,6 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162021055-salesforce-testing",
-        "company": "Sopra Steria",
-        "title": "Salesforce Testing",
-        "location": "Chennai, Tamil Nadu, , India"
-      },
-      {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
         "company": "Extreme Networks",
         "title": "SR QA Engineer 10297 – Networking (Wired/Wireless) / Cloud (AWS/Azure/GCP) / Python",
@@ -216,16 +210,16 @@
         "location": "Chennai, India"
       },
       {
+        "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162021055-salesforce-testing",
+        "company": "Sopra Steria",
+        "title": "Salesforce Testing",
+        "location": "Chennai, Tamil Nadu, , India"
+      },
+      {
         "url": "https://jobs.smartrecruiters.com/SikaAG/744000147221199-sr-executive-assistant-manager-qa-qc",
         "company": "Sika",
         "title": "Sr. Executive / Assistant Manager QA/QC",
         "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/QIMA/744000074491587-quality-inspector",
@@ -238,12 +232,6 @@
         "company": "QIMA",
         "title": "Quality Inspector",
         "location": "Chennai, TN, India"
-      },
-      {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
@@ -268,6 +256,12 @@
         "company": "NETGEAR",
         "title": "Engineer II, System validation Test",
         "location": "Chennai, India · Chennai"
+      },
+      {
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167084664-in-rbin-deputy-manager-assistant-manager-supplier-quality-management-pt-gt-puq",
