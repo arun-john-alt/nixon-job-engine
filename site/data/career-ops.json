@@ -158,14 +158,14 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-22T08:19:20+00:00",
-    "scanDateIst": "2026-12-22",
+    "checkedAt": "2026-12-23T05:34:13+00:00",
+    "scanDateIst": "2026-12-23",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 41691,
-    "candidateCount": 18,
-    "sourceFailures": 6,
+    "examined": 41732,
+    "candidateCount": 19,
+    "sourceFailures": 4,
     "candidates": [
       {
         "url": "https://jobs.lever.co/extremenetworks/e9c06b98-d7e5-4273-a092-45ca693b3ba5",
@@ -222,12 +222,6 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
-        "company": "PDI Technologies Inc",
-        "title": "Test Automation Engineer",
-        "location": "Chennai"
-      },
-      {
         "url": "https://jobs.smartrecruiters.com/QIMA/744000074491587-quality-inspector",
         "company": "QIMA",
         "title": "Quality Inspector",
@@ -238,6 +232,12 @@
         "company": "QIMA",
         "title": "Quality Inspector",
         "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f",
+        "company": "PDI Technologies Inc",
+        "title": "Test Automation Engineer",
+        "location": "Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
@@ -262,6 +262,12 @@
         "company": "NETGEAR",
         "title": "Engineer II, System validation Test",
         "location": "Chennai, India · Chennai"
+      },
+      {
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
