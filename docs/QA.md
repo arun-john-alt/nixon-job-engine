@@ -363,3 +363,8 @@ All 54 Node and 114 Python tests passed during this resumed check; source code w
 - Full employer descriptions loaded for Greenhouse (Insurity and YipitData) and SmartRecruiters (MicroStrategy). Console error log was empty during the final desktop check.
 - Impeccable's detector identified small navigation labels and contrast risks. Increased functional text to at least 11 px and scoped paper/blue text colors and active hover states. Visual checks followed those changes.
 - Node tests, Python tests, dataset validation and public build/privacy gate passed. Employer description availability remains dependent on the employer's public feed and browser CORS policy.
+
+
+### 24 December 2026 daily Career Ops review
+
+61 Node and 114 Python tests passed; public validation and privacy build passed. Live Career Ops, 390px role details, Evidence tab and return navigation worked without horizontal overflow. Browser viewport was reset. All 19 queued vacancies had current exact application evidence and unchanged complete descriptions. Discovery time remains separate from the new evaluation. The scan-time summary reports 12 openings; current 48-hour expiry leaves 10. HP Senior Data Quality Engineer and Genesys Senior QA Engineer (ServiceNow) are unconfirmed after freshness expiry, not proven closed. Recovery remains subject to the shared rolling budget.
