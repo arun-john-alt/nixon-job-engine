@@ -158,26 +158,26 @@
     ]
   },
   "discovery": {
-    "checkedAt": "2026-12-30T02:17:21+00:00",
+    "checkedAt": "2026-12-30T09:55:37+00:00",
     "scanDateIst": "2026-12-30",
     "status": "partial",
     "scanned": 80,
     "skipped": 25,
-    "examined": 40267,
+    "examined": 40393,
     "candidateCount": 19,
-    "sourceFailures": 5,
+    "sourceFailures": 3,
     "candidates": [
-      {
-        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
-        "company": "MicroStrategy",
-        "title": "Quality Engineer, Senior",
-        "location": "Chennai, , India"
-      },
       {
         "url": "https://job-boards.greenhouse.io/yipitdata/jobs/6743082",
         "company": "YipitData",
         "title": "Senior SDET",
         "location": "India Remote"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/MicroStrategy1/744000160447929-quality-engineer-senior",
+        "company": "MicroStrategy",
+        "title": "Quality Engineer, Senior",
+        "location": "Chennai, , India"
       },
       {
         "url": "https://jobs.smartrecruiters.com/Rotork1/744000157962179-senior-supplier-quality-development-engineer",
@@ -222,12 +222,6 @@
         "location": "Chennai, TN, India"
       },
       {
-        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
-        "company": "Uniphore",
-        "title": "Senior Staff Software Engineer (SDET)",
-        "location": "India - Bangalore · India - Chennai"
-      },
-      {
         "url": "https://jobs.smartrecruiters.com/QIMA/744000074491587-quality-inspector",
         "company": "QIMA",
         "title": "Quality Inspector",
@@ -238,6 +232,24 @@
         "company": "QIMA",
         "title": "Quality Inspector",
         "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
+        "company": "Bosch Group",
+        "title": "IN_RBIN_Deputy Manager_Sales Quality Warranty",
+        "location": "Chennai, TAMILNADU, India, Remote"
+      },
+      {
+        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160534670-senior-engineer-assistant-manager-product-quality-engineer-chip-power-tools-plant",
+        "company": "Bosch Group",
+        "title": "Senior Engineer / Assistant Manager - Product Quality Engineer (Chip - Power Tools Plant)",
+        "location": "Chennai, TN, India"
+      },
+      {
+        "url": "https://uniphore.wd503.myworkdayjobs.com/Uniphore/job/India---Bangalore/Senior-Staff-Software-Engineer--SDET-_JR101144-1",
+        "company": "Uniphore",
+        "title": "Senior Staff Software Engineer (SDET)",
+        "location": "India - Bangalore · India - Chennai"
       },
       {
         "url": "https://job-boards.greenhouse.io/platformscience/jobs/8034495003",
@@ -268,18 +280,6 @@
         "company": "PDI Technologies Inc",
         "title": "Test Automation Engineer",
         "location": "Chennai"
-      },
-      {
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164268719-in-rbin-deputy-manager-sales-quality-warranty",
-        "company": "Bosch Group",
-        "title": "IN_RBIN_Deputy Manager_Sales Quality Warranty",
-        "location": "Chennai, TAMILNADU, India, Remote"
-      },
-      {
-        "url": "https://jobs.smartrecruiters.com/BoschGroup/744000160534670-senior-engineer-assistant-manager-product-quality-engineer-chip-power-tools-plant",
-        "company": "Bosch Group",
-        "title": "Senior Engineer / Assistant Manager - Product Quality Engineer (Chip - Power Tools Plant)",
-        "location": "Chennai, TN, India"
       }
     ]
   },
